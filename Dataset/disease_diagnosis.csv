@@ -1,0 +1,2001 @@
+Age,Gender,Symptom,Heart_Rate_bpm,Body_Temperature,Blood_Pressure,Diagnosis
+74,Male,Fatigue,69,39.4,132/91,Flu
+66,Female,Sore throat,95,39.0,174/98,Healthy
+32,Male,Body ache,77,36.8,136/60,Healthy
+21,Female,Shortness of breath,72,38.9,147/82,Healthy
+53,Male,Runny nose,100,36.6,109/106,Healthy
+22,Male,Sore throat,90,39.5,107/92,Flu
+21,Male,Sore throat,71,37.5,126/82,Bronchitis
+71,Male,Headache,64,38.6,153/99,Healthy
+56,Female,Shortness of breath,103,36.2,152/71,Cold
+53,Male,Cough,62,39.5,111/104,Flu
+72,Female,Shortness of breath,83,37.0,152/62,Healthy
+28,Female,Runny nose,63,36.3,151/96,Cold
+78,Male,Body ache,117,38.9,149/113,Healthy
+23,Male,Shortness of breath,118,37.0,179/70,Bronchitis
+55,Female,Headache,103,37.7,125/98,Healthy
+19,Female,Fatigue,101,39.8,100/67,Pneumonia
+46,Male,Headache,65,38.2,131/67,Healthy
+68,Female,Runny nose,94,38.4,175/111,Healthy
+31,Male,Headache,63,35.7,169/93,Cold
+46,Female,Fatigue,85,35.5,161/110,Bronchitis
+58,Male,Sore throat,95,38.3,142/80,Healthy
+73,Female,Fever,60,37.1,177/89,Healthy
+30,Female,Headache,87,38.6,177/85,Bronchitis
+69,Male,Headache,107,39.0,154/65,Pneumonia
+60,Female,Body ache,64,39.2,159/90,Healthy
+45,Female,Fever,98,37.3,161/76,Bronchitis
+49,Female,Headache,92,40.0,120/118,Flu
+75,Male,Cough,118,38.5,124/103,Bronchitis
+51,Male,Sore throat,103,37.7,162/100,Healthy
+35,Female,Cough,119,37.4,119/60,Healthy
+18,Female,Fatigue,117,38.9,108/101,Healthy
+62,Female,Runny nose,116,36.8,176/100,Healthy
+24,Female,Fatigue,105,39.2,159/114,Bronchitis
+64,Female,Fever,97,39.7,126/75,Flu
+53,Female,Runny nose,74,39.9,166/79,Bronchitis
+53,Female,Fever,101,39.2,127/113,Pneumonia
+62,Male,Fever,108,36.9,176/119,Healthy
+71,Female,Cough,63,36.6,153/92,Bronchitis
+27,Male,Headache,94,37.7,112/67,Healthy
+67,Female,Cough,105,36.8,104/108,Healthy
+78,Male,Cough,65,37.1,105/73,Bronchitis
+23,Female,Fatigue,98,39.8,150/83,Healthy
+78,Female,Shortness of breath,70,39.4,156/69,Flu
+32,Female,Shortness of breath,73,39.0,108/60,Healthy
+38,Male,Runny nose,92,36.3,123/61,Healthy
+36,Female,Fever,107,37.4,90/110,Healthy
+71,Female,Runny nose,70,37.4,97/115,Healthy
+37,Female,Runny nose,112,37.0,98/105,Healthy
+55,Male,Shortness of breath,91,36.3,174/116,Healthy
+31,Female,Fever,62,37.7,115/79,Healthy
+49,Female,Runny nose,83,36.3,98/64,Healthy
+55,Female,Headache,118,40.0,124/99,Healthy
+49,Female,Headache,110,36.2,104/114,Cold
+38,Male,Runny nose,91,38.3,146/95,Healthy
+73,Male,Sore throat,91,36.4,134/119,Healthy
+50,Male,Shortness of breath,60,39.3,99/102,Healthy
+38,Male,Headache,83,37.9,144/89,Bronchitis
+77,Female,Fatigue,107,35.8,93/118,Bronchitis
+49,Male,Fever,94,37.7,146/81,Bronchitis
+61,Female,Fever,91,37.8,150/93,Healthy
+45,Male,Sore throat,107,39.5,156/117,Healthy
+76,Female,Headache,60,36.4,152/112,Healthy
+47,Male,Runny nose,116,38.9,145/66,Pneumonia
+49,Male,Cough,103,36.9,162/68,Bronchitis
+33,Female,Sore throat,87,37.5,141/118,Healthy
+79,Male,Headache,96,35.8,165/96,Healthy
+23,Male,Runny nose,89,38.2,115/75,Healthy
+29,Female,Body ache,99,37.8,151/90,Healthy
+59,Female,Fever,91,36.3,138/109,Healthy
+32,Female,Shortness of breath,66,39.2,99/63,Flu
+50,Male,Cough,82,35.8,102/91,Cold
+79,Male,Fatigue,94,37.7,173/83,Healthy
+65,Male,Headache,112,36.5,122/115,Healthy
+70,Female,Runny nose,86,39.3,162/63,Bronchitis
+66,Male,Body ache,98,39.3,163/99,Flu
+20,Male,Runny nose,106,37.8,153/78,Healthy
+31,Female,Shortness of breath,118,35.6,120/64,Cold
+51,Female,Headache,71,36.7,92/63,Healthy
+24,Female,Runny nose,99,39.2,106/67,Healthy
+64,Male,Headache,107,38.5,169/112,Pneumonia
+61,Female,Body ache,105,36.8,139/110,Healthy
+55,Female,Headache,115,39.3,134/92,Bronchitis
+41,Female,Runny nose,84,39.6,159/76,Healthy
+27,Female,Runny nose,111,38.8,164/96,Healthy
+53,Female,Runny nose,88,39.2,131/83,Flu
+63,Female,Shortness of breath,95,39.0,161/95,Healthy
+70,Male,Body ache,74,39.8,113/68,Healthy
+70,Female,Body ache,83,38.9,100/77,Healthy
+73,Male,Shortness of breath,117,38.9,128/76,Healthy
+31,Male,Body ache,90,36.7,91/75,Healthy
+57,Male,Runny nose,113,36.5,124/96,Healthy
+39,Female,Fever,72,39.6,119/66,Flu
+71,Male,Shortness of breath,100,37.3,174/61,Bronchitis
+72,Female,Shortness of breath,90,36.5,96/101,Healthy
+62,Female,Body ache,110,36.1,91/79,Healthy
+35,Female,Fatigue,75,38.3,128/96,Healthy
+67,Male,Body ache,117,39.1,137/99,Flu
+63,Male,Sore throat,104,36.5,116/98,Healthy
+44,Male,Headache,96,35.8,148/95,Healthy
+53,Female,Fatigue,90,36.4,128/99,Cold
+54,Male,Fever,80,37.9,171/76,Healthy
+54,Male,Runny nose,109,36.8,102/81,Healthy
+34,Male,Fatigue,77,37.3,130/78,Healthy
+44,Female,Fever,75,37.6,116/96,Healthy
+69,Female,Sore throat,77,39.2,96/102,Bronchitis
+59,Female,Fever,97,36.0,96/86,Healthy
+54,Female,Sore throat,97,38.4,130/66,Healthy
+51,Female,Headache,88,38.9,140/104,Healthy
+36,Female,Shortness of breath,102,39.0,162/95,Healthy
+47,Female,Shortness of breath,117,37.2,137/112,Healthy
+57,Female,Sore throat,117,36.7,168/90,Healthy
+34,Male,Sore throat,96,35.9,123/87,Healthy
+57,Male,Fatigue,63,38.5,152/64,Flu
+58,Female,Headache,95,37.4,100/115,Healthy
+29,Male,Body ache,69,37.3,172/67,Healthy
+52,Female,Body ache,83,37.9,123/97,Healthy
+69,Male,Cough,74,37.5,138/118,Healthy
+47,Male,Shortness of breath,91,37.0,177/105,Healthy
+64,Female,Headache,64,38.1,128/118,Healthy
+50,Male,Fever,87,39.2,99/109,Flu
+30,Male,Cough,94,36.3,172/105,Cold
+58,Female,Fever,117,36.6,169/116,Healthy
+27,Male,Body ache,106,37.5,124/105,Healthy
+68,Female,Fatigue,80,38.5,135/60,Healthy
+68,Female,Body ache,107,38.2,135/93,Healthy
+25,Female,Headache,84,38.6,148/60,Healthy
+46,Male,Runny nose,94,36.3,92/67,Cold
+36,Male,Fever,90,37.7,117/106,Healthy
+25,Male,Fever,114,38.4,120/104,Pneumonia
+54,Male,Shortness of breath,65,36.9,108/118,Healthy
+34,Female,Fever,92,37.2,166/115,Healthy
+42,Male,Headache,80,35.5,138/74,Healthy
+73,Male,Runny nose,65,37.5,112/79,Bronchitis
+57,Male,Body ache,69,38.2,121/86,Bronchitis
+25,Female,Runny nose,117,38.1,173/103,Healthy
+45,Female,Shortness of breath,74,36.6,138/103,Healthy
+77,Female,Cough,63,37.0,163/113,Healthy
+33,Female,Runny nose,96,36.7,123/84,Healthy
+64,Female,Runny nose,93,38.0,158/80,Bronchitis
+18,Female,Cough,105,39.8,110/90,Healthy
+63,Female,Headache,80,35.6,166/79,Healthy
+70,Female,Cough,81,36.8,95/103,Healthy
+79,Male,Runny nose,91,38.0,98/116,Healthy
+26,Male,Sore throat,63,37.5,107/118,Healthy
+46,Male,Fatigue,72,39.3,97/102,Flu
+40,Female,Runny nose,74,38.0,150/115,Healthy
+47,Female,Shortness of breath,112,37.8,151/72,Healthy
+65,Female,Cough,65,35.7,147/82,Bronchitis
+36,Female,Headache,97,38.8,115/68,Healthy
+29,Male,Shortness of breath,110,36.7,100/92,Healthy
+71,Female,Runny nose,87,36.6,91/75,Healthy
+23,Male,Headache,93,38.3,117/83,Bronchitis
+54,Female,Runny nose,73,35.5,165/80,Healthy
+59,Male,Fatigue,75,39.3,165/98,Healthy
+55,Male,Fatigue,81,37.3,174/92,Bronchitis
+75,Female,Cough,116,38.1,156/62,Bronchitis
+41,Female,Sore throat,74,39.0,110/64,Healthy
+25,Male,Fever,102,39.1,98/114,Pneumonia
+46,Male,Fever,66,38.8,142/118,Flu
+72,Female,Shortness of breath,108,36.0,132/108,Cold
+39,Male,Body ache,106,37.9,119/79,Healthy
+77,Female,Sore throat,82,38.1,110/96,Bronchitis
+71,Male,Body ache,66,36.6,118/117,Healthy
+46,Female,Headache,75,36.9,91/87,Healthy
+74,Male,Fever,74,39.6,149/109,Flu
+35,Female,Cough,75,37.0,170/90,Bronchitis
+51,Male,Cough,68,39.0,160/92,Healthy
+63,Male,Headache,119,37.9,174/109,Healthy
+34,Female,Headache,83,36.6,166/89,Healthy
+54,Female,Cough,74,36.6,176/71,Healthy
+54,Male,Cough,103,37.4,99/114,Healthy
+65,Male,Sore throat,102,39.3,172/70,Flu
+57,Female,Cough,71,39.7,106/62,Bronchitis
+75,Male,Sore throat,106,37.2,131/71,Healthy
+39,Male,Shortness of breath,88,37.2,160/102,Healthy
+49,Male,Body ache,93,36.3,124/67,Cold
+73,Male,Sore throat,94,36.5,178/112,Healthy
+73,Female,Sore throat,103,38.9,151/116,Healthy
+61,Female,Shortness of breath,109,38.0,112/75,Healthy
+37,Male,Fever,89,35.7,132/105,Healthy
+44,Female,Sore throat,75,37.0,101/77,Healthy
+46,Male,Fever,117,38.2,137/90,Pneumonia
+46,Male,Cough,64,38.1,167/106,Bronchitis
+71,Male,Cough,107,39.6,100/70,Bronchitis
+52,Male,Body ache,116,39.9,102/93,Healthy
+73,Male,Fever,93,37.2,141/89,Healthy
+55,Female,Shortness of breath,93,39.6,160/67,Healthy
+42,Female,Sore throat,112,38.6,125/102,Healthy
+39,Female,Body ache,78,39.4,125/102,Healthy
+59,Male,Cough,106,39.5,159/108,Pneumonia
+27,Male,Body ache,91,38.2,90/109,Bronchitis
+62,Male,Shortness of breath,105,35.7,171/108,Healthy
+47,Female,Fever,98,38.5,150/86,Flu
+78,Female,Headache,86,36.0,170/109,Bronchitis
+62,Female,Fever,75,36.9,158/66,Bronchitis
+55,Female,Shortness of breath,94,38.8,148/98,Healthy
+51,Female,Fever,108,38.7,163/69,Pneumonia
+55,Male,Fatigue,82,38.0,98/85,Bronchitis
+67,Female,Headache,84,37.2,177/102,Bronchitis
+19,Female,Body ache,73,39.1,131/99,Flu
+69,Male,Fatigue,98,38.2,114/114,Healthy
+71,Female,Cough,83,35.7,130/64,Cold
+52,Female,Sore throat,110,38.8,132/116,Healthy
+78,Female,Shortness of breath,85,38.7,114/71,Healthy
+63,Male,Runny nose,116,38.0,94/107,Healthy
+69,Male,Sore throat,84,39.7,115/81,Healthy
+63,Male,Fatigue,87,35.6,160/78,Cold
+48,Female,Cough,115,39.3,163/64,Pneumonia
+31,Male,Cough,87,35.9,170/95,Bronchitis
+73,Female,Runny nose,97,35.6,140/78,Bronchitis
+59,Female,Shortness of breath,112,38.5,141/92,Healthy
+64,Male,Sore throat,93,36.9,175/62,Healthy
+27,Female,Cough,79,36.4,136/113,Cold
+65,Male,Body ache,104,36.4,157/107,Cold
+24,Female,Sore throat,105,38.1,174/63,Healthy
+56,Female,Headache,102,37.7,159/72,Healthy
+79,Male,Fatigue,107,37.4,150/90,Healthy
+43,Male,Fever,97,39.0,108/61,Flu
+61,Female,Body ache,119,37.7,174/78,Healthy
+68,Female,Fatigue,77,36.0,102/100,Healthy
+29,Male,Runny nose,85,35.9,104/95,Bronchitis
+63,Female,Headache,113,36.5,160/103,Healthy
+77,Male,Cough,77,36.4,155/64,Bronchitis
+49,Male,Sore throat,62,37.0,133/107,Healthy
+59,Male,Body ache,70,36.9,169/110,Healthy
+46,Female,Cough,97,36.2,175/69,Bronchitis
+47,Female,Shortness of breath,60,36.5,159/103,Healthy
+58,Male,Cough,86,37.1,158/60,Healthy
+40,Male,Fatigue,73,37.4,101/90,Healthy
+43,Male,Fever,115,36.6,92/100,Healthy
+21,Female,Fever,90,37.1,90/96,Healthy
+66,Male,Runny nose,86,37.8,147/101,Healthy
+47,Female,Fever,110,36.6,99/115,Healthy
+24,Male,Headache,73,37.9,139/115,Healthy
+65,Male,Headache,72,37.9,96/91,Healthy
+37,Male,Sore throat,62,36.0,145/60,Cold
+36,Male,Runny nose,86,38.3,118/96,Healthy
+54,Female,Fatigue,119,39.2,133/108,Flu
+36,Male,Fever,65,36.4,151/85,Healthy
+19,Female,Fever,107,35.9,90/113,Healthy
+20,Male,Fatigue,91,39.8,146/119,Healthy
+56,Female,Sore throat,85,38.4,106/105,Healthy
+62,Female,Runny nose,117,39.6,128/77,Healthy
+23,Male,Fatigue,117,39.0,166/73,Flu
+18,Male,Headache,107,38.6,93/81,Bronchitis
+38,Male,Fever,79,36.1,108/62,Healthy
+72,Female,Fatigue,89,38.6,124/82,Healthy
+51,Female,Runny nose,107,36.5,144/62,Healthy
+39,Female,Shortness of breath,79,37.9,145/102,Healthy
+27,Female,Headache,80,38.5,145/60,Flu
+68,Female,Fever,83,39.1,162/103,Flu
+28,Female,Shortness of breath,66,39.7,155/113,Healthy
+23,Male,Cough,93,35.9,110/94,Cold
+21,Female,Runny nose,94,35.8,170/64,Healthy
+77,Female,Headache,114,39.6,139/82,Flu
+57,Male,Sore throat,77,39.8,129/67,Healthy
+62,Male,Fatigue,66,39.2,121/114,Bronchitis
+56,Male,Fatigue,61,35.5,90/110,Healthy
+73,Male,Headache,119,37.5,105/77,Healthy
+47,Female,Fever,93,36.1,164/86,Healthy
+67,Male,Headache,109,38.3,105/96,Healthy
+39,Female,Body ache,73,35.8,149/101,Healthy
+71,Male,Body ache,98,39.8,117/116,Healthy
+25,Male,Sore throat,117,39.6,127/94,Healthy
+37,Male,Body ache,104,36.8,112/109,Healthy
+35,Male,Runny nose,75,37.9,129/82,Healthy
+30,Female,Body ache,64,37.6,95/114,Healthy
+34,Male,Fever,92,37.6,145/94,Healthy
+66,Male,Runny nose,73,36.4,90/103,Healthy
+33,Female,Runny nose,91,37.4,171/103,Healthy
+63,Female,Runny nose,107,39.7,116/69,Healthy
+18,Female,Sore throat,81,36.9,129/118,Bronchitis
+26,Female,Body ache,81,37.1,150/62,Healthy
+66,Male,Sore throat,116,36.8,149/71,Healthy
+78,Female,Sore throat,90,35.7,125/86,Cold
+37,Female,Fatigue,119,38.4,128/118,Healthy
+64,Female,Fatigue,76,40.0,158/116,Bronchitis
+25,Female,Fever,76,37.5,174/83,Healthy
+34,Female,Headache,119,38.5,165/70,Healthy
+26,Male,Sore throat,77,39.7,177/86,Healthy
+22,Male,Cough,118,37.7,146/89,Healthy
+57,Female,Fatigue,118,39.4,123/107,Healthy
+67,Female,Cough,89,39.9,100/66,Bronchitis
+47,Female,Body ache,77,39.2,95/105,Flu
+27,Male,Fever,104,37.9,131/80,Healthy
+77,Female,Sore throat,81,37.2,100/80,Healthy
+35,Male,Runny nose,100,35.5,131/60,Cold
+35,Female,Runny nose,107,39.4,161/79,Bronchitis
+77,Female,Fatigue,116,38.9,101/82,Healthy
+23,Male,Fever,63,39.1,159/87,Flu
+66,Male,Sore throat,80,36.6,148/113,Healthy
+31,Male,Shortness of breath,95,38.4,132/103,Flu
+24,Male,Body ache,106,37.0,121/119,Healthy
+43,Female,Shortness of breath,119,38.7,117/85,Healthy
+48,Female,Fatigue,72,36.0,103/112,Bronchitis
+50,Male,Cough,81,35.9,153/87,Bronchitis
+73,Male,Headache,85,38.9,128/119,Healthy
+47,Female,Runny nose,105,38.2,140/67,Healthy
+22,Female,Body ache,104,38.4,131/94,Healthy
+57,Male,Headache,72,39.7,148/81,Healthy
+46,Female,Cough,79,39.2,130/97,Flu
+36,Female,Runny nose,89,38.8,127/114,Healthy
+43,Female,Fatigue,112,37.1,111/74,Healthy
+27,Male,Cough,77,38.8,145/77,Bronchitis
+53,Male,Cough,96,39.5,113/113,Flu
+55,Male,Fever,119,35.7,91/68,Healthy
+50,Female,Cough,69,35.6,145/98,Healthy
+63,Female,Sore throat,75,38.5,107/88,Bronchitis
+42,Male,Body ache,95,38.1,148/80,Healthy
+48,Male,Shortness of breath,67,37.7,178/61,Healthy
+79,Female,Shortness of breath,90,37.6,173/61,Healthy
+39,Male,Body ache,104,39.6,157/119,Healthy
+32,Female,Shortness of breath,116,35.6,178/76,Bronchitis
+35,Female,Runny nose,95,37.6,164/68,Healthy
+50,Female,Headache,61,37.0,175/93,Healthy
+78,Female,Cough,83,37.8,133/75,Bronchitis
+49,Female,Body ache,94,35.8,111/112,Cold
+48,Female,Body ache,118,35.8,126/90,Cold
+42,Male,Fatigue,109,36.0,160/89,Healthy
+50,Male,Sore throat,65,39.1,110/118,Healthy
+29,Male,Shortness of breath,106,37.9,121/117,Healthy
+58,Female,Sore throat,95,35.6,159/94,Healthy
+26,Female,Sore throat,64,39.8,101/106,Bronchitis
+51,Male,Sore throat,80,39.6,143/82,Flu
+35,Male,Cough,68,37.2,133/70,Healthy
+59,Female,Fatigue,88,39.5,146/89,Healthy
+41,Male,Cough,99,38.7,168/116,Healthy
+25,Male,Fever,77,35.9,174/91,Healthy
+19,Male,Body ache,117,35.9,149/86,Cold
+65,Male,Shortness of breath,75,35.6,93/103,Healthy
+38,Female,Shortness of breath,102,39.9,120/84,Pneumonia
+69,Female,Shortness of breath,71,37.3,139/92,Healthy
+47,Male,Cough,119,37.3,175/68,Healthy
+57,Male,Fatigue,93,35.9,97/110,Healthy
+44,Male,Fatigue,103,38.1,113/78,Bronchitis
+47,Female,Fatigue,66,36.3,120/67,Cold
+37,Female,Fever,67,38.7,116/102,Flu
+75,Female,Fever,79,38.9,136/64,Flu
+57,Female,Cough,76,39.4,98/107,Flu
+69,Male,Sore throat,93,38.3,118/99,Healthy
+59,Male,Sore throat,92,37.9,147/98,Healthy
+22,Female,Fatigue,114,36.9,141/91,Healthy
+76,Male,Sore throat,116,36.1,169/103,Healthy
+24,Female,Fever,79,36.6,135/103,Healthy
+29,Female,Fever,96,37.7,175/66,Bronchitis
+53,Male,Shortness of breath,72,35.6,105/78,Cold
+40,Male,Cough,107,36.5,97/89,Bronchitis
+46,Male,Fatigue,64,37.4,105/61,Healthy
+60,Male,Runny nose,98,37.6,90/111,Healthy
+47,Female,Runny nose,98,38.4,112/86,Healthy
+44,Female,Fatigue,81,39.4,120/63,Bronchitis
+25,Female,Fatigue,82,38.2,114/66,Bronchitis
+29,Male,Body ache,91,40.0,96/62,Flu
+65,Female,Fatigue,76,38.9,92/101,Healthy
+35,Female,Body ache,105,35.8,155/113,Bronchitis
+29,Male,Runny nose,112,35.9,103/101,Healthy
+24,Female,Sore throat,68,38.5,158/79,Flu
+39,Male,Body ache,71,37.4,169/91,Healthy
+49,Female,Fever,68,39.6,115/91,Flu
+21,Male,Runny nose,117,38.1,127/115,Bronchitis
+73,Female,Fatigue,89,38.0,143/60,Healthy
+29,Male,Cough,119,38.9,128/87,Healthy
+51,Female,Cough,98,38.7,178/84,Healthy
+54,Female,Body ache,112,38.9,165/111,Healthy
+50,Female,Fatigue,92,39.4,115/98,Flu
+23,Female,Cough,119,36.1,100/73,Bronchitis
+26,Male,Fatigue,64,38.9,171/87,Healthy
+53,Female,Body ache,110,40.0,166/106,Healthy
+57,Female,Body ache,104,39.0,117/60,Flu
+53,Female,Sore throat,65,35.6,142/72,Healthy
+79,Female,Headache,93,37.6,103/68,Healthy
+60,Male,Body ache,64,36.9,102/86,Healthy
+19,Female,Headache,112,36.8,151/107,Healthy
+27,Female,Sore throat,60,37.6,102/96,Healthy
+60,Female,Body ache,95,35.7,107/112,Healthy
+23,Female,Runny nose,63,38.4,152/77,Flu
+65,Male,Fever,60,36.5,178/111,Bronchitis
+75,Female,Sore throat,105,37.7,135/81,Healthy
+75,Male,Fever,65,36.3,110/87,Healthy
+19,Female,Fever,102,37.8,112/63,Healthy
+63,Male,Fever,111,35.8,174/115,Healthy
+37,Female,Headache,69,38.4,103/83,Healthy
+28,Male,Fever,67,38.6,128/76,Flu
+34,Female,Fever,113,38.1,172/113,Flu
+22,Male,Body ache,88,38.5,125/119,Healthy
+64,Female,Fatigue,108,37.6,129/105,Healthy
+66,Female,Shortness of breath,99,36.1,120/74,Cold
+23,Male,Shortness of breath,66,36.6,145/70,Healthy
+37,Female,Body ache,83,38.0,98/87,Healthy
+58,Female,Body ache,94,37.5,99/72,Healthy
+26,Male,Fever,99,36.9,142/80,Healthy
+79,Female,Runny nose,108,36.0,93/81,Cold
+23,Female,Cough,109,36.9,155/77,Healthy
+30,Male,Shortness of breath,95,37.0,130/61,Healthy
+31,Female,Body ache,111,37.9,157/90,Healthy
+24,Female,Sore throat,118,39.2,142/91,Healthy
+23,Male,Shortness of breath,67,36.6,110/111,Healthy
+21,Male,Sore throat,104,37.5,167/117,Healthy
+49,Female,Runny nose,87,37.2,171/116,Healthy
+61,Male,Body ache,68,38.2,167/67,Healthy
+41,Female,Cough,63,38.8,118/93,Healthy
+67,Female,Shortness of breath,83,39.9,167/75,Flu
+34,Female,Fatigue,84,38.3,142/75,Healthy
+70,Female,Headache,93,38.8,138/61,Flu
+53,Female,Body ache,93,39.0,163/113,Flu
+34,Female,Cough,102,39.8,121/112,Healthy
+52,Male,Headache,77,38.1,97/112,Flu
+37,Male,Headache,103,36.9,111/104,Healthy
+73,Female,Fatigue,80,38.8,130/72,Healthy
+34,Female,Body ache,109,35.7,166/67,Healthy
+32,Male,Runny nose,106,36.2,137/75,Healthy
+67,Female,Fever,94,36.8,171/84,Healthy
+28,Male,Headache,99,36.3,164/78,Cold
+57,Male,Shortness of breath,100,36.3,90/94,Healthy
+59,Male,Runny nose,78,38.0,155/80,Healthy
+27,Male,Headache,88,38.4,148/98,Healthy
+32,Female,Fatigue,64,38.4,170/70,Flu
+57,Male,Cough,62,38.9,146/81,Bronchitis
+47,Male,Body ache,111,39.8,100/77,Bronchitis
+40,Male,Headache,111,39.5,177/117,Flu
+32,Female,Fever,98,35.7,165/60,Healthy
+30,Male,Cough,108,37.8,145/82,Healthy
+56,Male,Sore throat,89,35.7,174/111,Healthy
+64,Female,Fever,112,38.7,99/81,Pneumonia
+70,Male,Runny nose,76,37.2,153/72,Healthy
+21,Male,Shortness of breath,67,38.8,145/91,Healthy
+44,Female,Sore throat,83,35.9,115/69,Cold
+51,Male,Headache,111,37.4,131/80,Healthy
+60,Female,Fatigue,112,37.6,144/101,Healthy
+22,Female,Fever,104,38.4,159/70,Pneumonia
+60,Male,Body ache,69,36.0,116/82,Cold
+40,Male,Shortness of breath,81,38.2,162/91,Flu
+46,Female,Fever,82,39.8,118/72,Flu
+19,Female,Headache,84,37.5,120/75,Healthy
+35,Male,Fatigue,63,38.7,136/93,Healthy
+57,Female,Fever,99,39.4,175/60,Flu
+64,Female,Runny nose,102,38.0,167/90,Healthy
+73,Female,Headache,101,38.1,139/75,Healthy
+41,Male,Fatigue,74,36.4,111/101,Cold
+79,Female,Fever,74,36.2,158/96,Healthy
+21,Female,Runny nose,98,37.5,105/80,Bronchitis
+73,Female,Runny nose,62,36.5,112/75,Healthy
+53,Male,Cough,114,35.7,138/89,Bronchitis
+43,Male,Body ache,119,39.8,107/90,Healthy
+36,Male,Fever,86,36.7,157/105,Healthy
+55,Male,Sore throat,75,36.3,159/86,Cold
+20,Female,Headache,101,37.6,117/68,Healthy
+73,Male,Cough,78,37.7,175/111,Healthy
+71,Male,Fatigue,105,37.1,110/71,Healthy
+40,Female,Shortness of breath,117,37.4,179/73,Healthy
+39,Female,Shortness of breath,80,37.6,175/80,Healthy
+52,Male,Cough,109,39.1,140/116,Bronchitis
+71,Male,Runny nose,112,36.9,102/74,Healthy
+35,Female,Shortness of breath,91,37.3,154/81,Healthy
+69,Male,Runny nose,69,36.7,140/61,Bronchitis
+25,Female,Cough,85,39.0,119/107,Bronchitis
+30,Male,Runny nose,111,37.7,115/102,Healthy
+55,Male,Shortness of breath,69,39.7,92/82,Healthy
+60,Male,Sore throat,97,38.3,141/109,Healthy
+34,Male,Fatigue,79,39.7,94/64,Healthy
+76,Male,Fatigue,114,38.4,125/80,Bronchitis
+56,Male,Shortness of breath,94,36.9,133/114,Healthy
+30,Male,Fever,82,36.8,129/81,Healthy
+73,Male,Body ache,103,38.6,174/73,Healthy
+52,Male,Runny nose,94,36.9,125/82,Healthy
+52,Male,Sore throat,116,37.7,168/63,Bronchitis
+36,Male,Fatigue,106,39.2,128/96,Healthy
+49,Female,Fever,75,36.9,90/63,Bronchitis
+50,Male,Fever,106,38.2,125/80,Flu
+51,Female,Sore throat,79,37.6,143/106,Healthy
+41,Female,Headache,103,35.7,160/95,Bronchitis
+62,Male,Sore throat,102,37.5,144/113,Healthy
+74,Female,Fever,64,38.3,113/111,Flu
+65,Female,Shortness of breath,95,36.8,111/108,Healthy
+19,Male,Sore throat,107,35.7,96/98,Cold
+49,Female,Runny nose,77,39.3,150/119,Healthy
+18,Female,Fatigue,108,36.5,167/102,Healthy
+21,Female,Headache,66,37.8,127/77,Bronchitis
+72,Male,Headache,108,37.1,138/78,Healthy
+24,Male,Fatigue,106,37.7,124/114,Healthy
+40,Female,Shortness of breath,77,38.0,147/88,Healthy
+66,Female,Shortness of breath,105,38.1,97/82,Healthy
+65,Female,Runny nose,111,36.4,107/89,Bronchitis
+69,Female,Fatigue,85,36.5,115/77,Healthy
+47,Male,Sore throat,86,37.6,115/116,Bronchitis
+78,Male,Headache,69,38.4,144/61,Flu
+23,Female,Sore throat,87,37.7,153/107,Healthy
+28,Male,Sore throat,72,37.5,151/117,Healthy
+18,Male,Sore throat,65,38.6,141/69,Flu
+44,Male,Sore throat,104,37.6,169/66,Healthy
+55,Female,Body ache,95,38.8,98/91,Healthy
+44,Female,Sore throat,64,36.1,99/93,Cold
+27,Female,Sore throat,107,36.0,169/64,Cold
+76,Male,Headache,98,38.6,119/78,Healthy
+45,Female,Runny nose,92,39.2,102/83,Bronchitis
+44,Female,Cough,101,38.9,177/109,Healthy
+37,Female,Body ache,101,36.4,143/110,Cold
+64,Male,Headache,65,38.3,168/60,Healthy
+24,Male,Headache,79,36.2,126/95,Healthy
+72,Male,Shortness of breath,89,36.0,139/84,Healthy
+39,Male,Cough,69,36.4,125/74,Cold
+55,Female,Fatigue,71,38.3,107/96,Bronchitis
+63,Male,Body ache,81,36.8,101/107,Healthy
+47,Female,Shortness of breath,61,39.9,124/61,Healthy
+78,Male,Shortness of breath,92,39.6,161/61,Healthy
+33,Male,Runny nose,97,38.4,174/107,Flu
+26,Male,Cough,64,36.7,171/74,Healthy
+57,Male,Cough,101,38.2,136/117,Bronchitis
+53,Female,Shortness of breath,62,35.5,124/63,Bronchitis
+29,Female,Cough,68,35.8,129/74,Bronchitis
+58,Female,Sore throat,86,37.6,136/112,Bronchitis
+27,Male,Sore throat,118,38.4,102/106,Healthy
+56,Female,Shortness of breath,82,36.5,170/105,Bronchitis
+52,Male,Body ache,93,39.2,103/94,Bronchitis
+40,Female,Fever,101,36.4,112/103,Bronchitis
+41,Male,Fatigue,82,35.7,145/94,Cold
+71,Male,Fatigue,63,37.6,124/65,Bronchitis
+38,Female,Fever,67,36.1,130/94,Healthy
+71,Male,Fatigue,67,38.7,110/63,Healthy
+60,Male,Shortness of breath,64,38.1,118/76,Flu
+36,Female,Fever,72,38.6,159/71,Flu
+32,Male,Sore throat,117,37.2,141/82,Healthy
+49,Male,Fever,104,37.2,172/96,Healthy
+19,Male,Shortness of breath,104,39.5,111/78,Healthy
+56,Female,Fever,77,38.2,108/83,Flu
+71,Male,Runny nose,62,36.8,156/112,Bronchitis
+36,Male,Body ache,73,39.6,165/64,Flu
+53,Male,Shortness of breath,71,35.6,116/100,Healthy
+21,Female,Shortness of breath,116,37.0,113/73,Healthy
+57,Female,Body ache,75,38.6,109/94,Flu
+40,Female,Runny nose,119,38.2,105/69,Flu
+61,Female,Cough,68,37.0,98/76,Healthy
+52,Male,Cough,61,39.5,129/93,Flu
+22,Female,Cough,74,36.5,125/107,Healthy
+61,Male,Shortness of breath,99,36.4,103/71,Healthy
+61,Male,Shortness of breath,85,38.2,134/67,Healthy
+65,Female,Fever,112,38.6,109/61,Pneumonia
+29,Male,Fever,107,38.5,136/112,Pneumonia
+51,Female,Fatigue,69,35.6,131/99,Bronchitis
+60,Male,Sore throat,67,37.8,132/66,Healthy
+19,Male,Sore throat,78,36.7,91/85,Healthy
+45,Female,Fever,69,37.6,101/81,Healthy
+65,Male,Runny nose,73,39.2,171/80,Healthy
+54,Male,Body ache,81,37.5,176/78,Healthy
+62,Female,Headache,106,36.1,166/86,Healthy
+72,Female,Cough,64,37.1,122/112,Bronchitis
+46,Female,Headache,83,36.2,164/95,Cold
+67,Female,Cough,87,38.8,136/82,Bronchitis
+35,Female,Body ache,91,39.6,97/67,Bronchitis
+34,Male,Shortness of breath,84,36.8,94/71,Bronchitis
+23,Female,Shortness of breath,103,35.6,108/91,Healthy
+57,Female,Runny nose,70,38.6,104/109,Healthy
+58,Female,Headache,82,39.7,135/85,Healthy
+28,Male,Runny nose,103,36.1,115/71,Bronchitis
+61,Male,Fatigue,71,38.8,169/116,Healthy
+61,Female,Body ache,89,39.2,172/100,Healthy
+35,Male,Shortness of breath,73,36.3,161/103,Healthy
+25,Female,Fatigue,102,38.2,146/119,Healthy
+32,Male,Body ache,90,37.2,131/93,Healthy
+35,Female,Sore throat,109,37.5,105/63,Healthy
+23,Male,Body ache,65,39.4,129/119,Healthy
+58,Male,Body ache,119,38.7,119/77,Healthy
+57,Male,Fatigue,82,36.9,146/82,Healthy
+28,Female,Cough,109,38.6,103/114,Healthy
+78,Female,Headache,112,37.6,165/60,Bronchitis
+72,Male,Shortness of breath,78,36.8,166/80,Healthy
+74,Female,Fatigue,62,38.7,139/86,Healthy
+53,Male,Runny nose,77,39.3,171/65,Bronchitis
+58,Female,Runny nose,69,39.2,178/92,Bronchitis
+74,Male,Headache,81,39.1,150/106,Healthy
+33,Male,Fatigue,64,39.0,109/96,Flu
+34,Male,Fatigue,80,37.2,97/105,Bronchitis
+47,Female,Sore throat,108,36.2,172/111,Cold
+61,Male,Cough,94,36.6,164/117,Bronchitis
+23,Female,Fever,81,38.0,137/79,Healthy
+43,Female,Headache,69,39.7,147/85,Healthy
+59,Female,Body ache,73,35.9,148/117,Cold
+31,Male,Shortness of breath,116,38.5,115/96,Bronchitis
+71,Female,Shortness of breath,110,37.9,142/115,Healthy
+49,Female,Cough,84,36.7,130/67,Bronchitis
+79,Female,Fatigue,72,38.3,171/119,Flu
+30,Male,Shortness of breath,103,35.7,166/81,Cold
+55,Female,Shortness of breath,109,38.1,110/69,Healthy
+27,Female,Headache,78,36.5,96/85,Healthy
+61,Female,Fatigue,77,39.1,126/117,Healthy
+51,Female,Fever,99,38.6,178/115,Flu
+46,Male,Cough,70,39.7,150/84,Healthy
+41,Female,Sore throat,113,35.5,148/67,Healthy
+20,Male,Body ache,118,39.4,146/113,Healthy
+45,Male,Fatigue,111,35.9,122/76,Cold
+48,Male,Cough,112,39.1,162/105,Pneumonia
+46,Male,Runny nose,77,35.7,125/96,Healthy
+57,Male,Fatigue,91,38.7,140/87,Flu
+74,Male,Shortness of breath,60,38.3,155/60,Healthy
+60,Male,Runny nose,119,37.1,103/112,Healthy
+30,Male,Body ache,90,38.9,101/106,Healthy
+27,Female,Runny nose,110,37.4,125/66,Healthy
+25,Female,Runny nose,80,39.7,99/64,Flu
+32,Male,Sore throat,117,37.6,120/112,Healthy
+61,Female,Sore throat,96,35.5,167/62,Cold
+37,Female,Fatigue,85,35.6,150/76,Cold
+40,Male,Sore throat,70,37.1,100/64,Healthy
+52,Female,Body ache,103,35.9,129/80,Cold
+63,Female,Body ache,105,38.2,154/92,Healthy
+21,Female,Fever,71,37.8,155/60,Healthy
+64,Male,Body ache,88,39.0,93/90,Flu
+57,Male,Cough,63,36.9,132/114,Healthy
+76,Female,Shortness of breath,79,39.5,100/60,Flu
+32,Male,Cough,89,38.8,146/98,Flu
+69,Male,Sore throat,79,37.7,143/106,Bronchitis
+25,Female,Shortness of breath,85,35.8,129/60,Cold
+66,Female,Runny nose,78,36.1,95/65,Healthy
+49,Female,Body ache,101,37.4,110/115,Healthy
+44,Female,Fever,82,37.5,126/93,Healthy
+51,Male,Runny nose,85,38.6,96/84,Flu
+65,Female,Body ache,99,36.1,164/66,Healthy
+78,Male,Headache,88,36.2,177/85,Cold
+27,Male,Fatigue,104,37.8,109/89,Bronchitis
+56,Male,Shortness of breath,75,36.4,172/102,Healthy
+22,Male,Sore throat,76,35.5,142/68,Bronchitis
+73,Male,Headache,79,36.0,168/77,Cold
+74,Male,Body ache,81,36.1,103/65,Cold
+49,Female,Body ache,69,37.1,105/76,Healthy
+60,Female,Shortness of breath,107,37.5,118/64,Healthy
+62,Male,Cough,62,39.6,127/76,Healthy
+68,Female,Sore throat,88,38.1,140/103,Flu
+52,Male,Body ache,95,36.9,155/93,Healthy
+63,Female,Headache,107,36.2,175/86,Healthy
+60,Female,Body ache,62,35.9,129/61,Bronchitis
+35,Male,Shortness of breath,64,38.4,161/116,Bronchitis
+35,Female,Fatigue,104,37.0,90/90,Healthy
+49,Female,Fatigue,89,35.5,133/95,Healthy
+41,Male,Runny nose,60,36.2,125/90,Healthy
+53,Male,Body ache,60,37.0,94/98,Healthy
+78,Male,Cough,102,38.7,179/102,Flu
+74,Male,Runny nose,72,35.5,110/77,Healthy
+38,Female,Fatigue,114,38.1,153/117,Flu
+31,Male,Fever,112,38.6,165/103,Flu
+21,Female,Body ache,107,38.3,156/115,Healthy
+27,Female,Fatigue,86,39.0,143/79,Flu
+49,Male,Shortness of breath,86,39.7,128/87,Healthy
+21,Female,Body ache,69,36.8,139/74,Healthy
+42,Male,Cough,116,37.8,146/110,Bronchitis
+47,Male,Shortness of breath,65,36.2,122/83,Bronchitis
+27,Male,Headache,105,36.4,118/111,Bronchitis
+30,Male,Runny nose,63,37.7,169/102,Bronchitis
+29,Male,Sore throat,96,39.8,125/112,Bronchitis
+64,Female,Fatigue,100,38.8,128/88,Healthy
+31,Female,Headache,62,36.6,154/109,Healthy
+33,Female,Fever,104,37.3,165/105,Bronchitis
+74,Male,Sore throat,92,39.3,104/108,Healthy
+54,Female,Headache,63,36.8,106/104,Healthy
+51,Male,Runny nose,66,36.0,163/117,Healthy
+57,Male,Sore throat,66,38.4,163/98,Flu
+51,Female,Runny nose,61,37.6,133/88,Healthy
+26,Male,Cough,73,39.0,161/99,Flu
+37,Female,Headache,93,39.2,136/61,Bronchitis
+24,Male,Shortness of breath,98,39.8,93/104,Healthy
+50,Male,Headache,66,38.9,123/74,Healthy
+60,Male,Body ache,112,36.2,151/70,Cold
+79,Male,Cough,119,37.4,178/118,Healthy
+30,Male,Fever,77,39.5,155/98,Flu
+32,Male,Cough,119,39.7,141/67,Healthy
+29,Male,Cough,85,39.5,147/106,Healthy
+59,Male,Cough,115,35.6,128/80,Cold
+18,Female,Headache,98,38.6,124/90,Flu
+46,Female,Headache,115,37.1,153/80,Healthy
+33,Male,Headache,103,38.9,147/111,Healthy
+67,Male,Fatigue,78,39.7,120/88,Healthy
+65,Male,Headache,62,39.1,174/95,Flu
+21,Female,Headache,87,37.1,175/65,Healthy
+56,Female,Fatigue,70,36.1,132/98,Cold
+71,Male,Fever,95,38.2,169/79,Flu
+21,Male,Cough,99,35.7,108/103,Bronchitis
+31,Female,Sore throat,84,36.8,121/107,Healthy
+62,Female,Fatigue,114,37.1,162/112,Healthy
+39,Male,Runny nose,117,39.4,102/92,Healthy
+38,Female,Sore throat,81,39.8,164/61,Healthy
+59,Male,Runny nose,91,38.6,114/97,Healthy
+71,Male,Fever,76,37.1,165/95,Healthy
+33,Female,Body ache,77,35.5,169/62,Healthy
+37,Male,Fatigue,62,38.9,93/99,Healthy
+40,Female,Shortness of breath,98,37.0,136/98,Bronchitis
+30,Female,Headache,115,39.7,171/89,Flu
+44,Female,Cough,63,39.8,125/61,Healthy
+29,Female,Headache,110,37.7,104/68,Healthy
+65,Male,Shortness of breath,88,37.5,146/79,Bronchitis
+35,Male,Shortness of breath,75,38.9,112/102,Healthy
+23,Female,Headache,89,37.5,149/107,Healthy
+61,Female,Sore throat,74,35.9,94/119,Healthy
+73,Female,Runny nose,72,36.5,171/92,Healthy
+38,Female,Cough,111,36.8,111/79,Bronchitis
+35,Female,Shortness of breath,81,36.7,141/103,Healthy
+47,Male,Body ache,111,39.8,147/116,Flu
+26,Female,Sore throat,66,39.6,102/88,Healthy
+38,Male,Fever,98,37.1,138/68,Healthy
+37,Male,Body ache,68,37.1,101/86,Healthy
+35,Male,Fatigue,95,35.8,130/100,Cold
+29,Female,Fever,71,38.4,146/90,Flu
+41,Female,Headache,74,36.1,130/103,Cold
+53,Male,Cough,88,37.4,96/60,Healthy
+32,Female,Cough,89,36.3,166/63,Bronchitis
+73,Male,Cough,78,37.6,177/62,Healthy
+79,Female,Headache,98,38.0,138/116,Healthy
+52,Male,Sore throat,117,35.9,134/119,Cold
+79,Male,Headache,118,37.8,178/75,Bronchitis
+75,Female,Headache,118,35.8,173/60,Healthy
+74,Female,Cough,65,39.1,165/91,Healthy
+76,Male,Sore throat,63,39.0,90/92,Flu
+29,Male,Fatigue,61,38.0,177/107,Healthy
+61,Male,Headache,94,37.0,104/109,Healthy
+25,Female,Sore throat,69,36.6,151/73,Healthy
+38,Female,Cough,116,39.6,121/87,Bronchitis
+30,Female,Headache,112,37.9,122/109,Healthy
+55,Female,Body ache,87,36.2,173/97,Healthy
+78,Male,Runny nose,88,37.3,101/104,Healthy
+58,Male,Sore throat,61,38.8,146/93,Bronchitis
+71,Male,Fever,86,35.6,158/93,Healthy
+68,Male,Runny nose,88,36.0,147/98,Bronchitis
+37,Male,Fatigue,78,36.7,109/100,Healthy
+74,Male,Body ache,74,39.6,173/67,Healthy
+76,Female,Headache,78,36.9,110/74,Bronchitis
+34,Male,Headache,97,38.1,161/95,Healthy
+58,Male,Fatigue,95,39.5,96/111,Healthy
+40,Female,Headache,94,39.1,125/71,Healthy
+49,Female,Shortness of breath,68,39.4,105/89,Healthy
+57,Male,Fatigue,70,39.6,139/108,Healthy
+23,Female,Headache,81,36.6,155/109,Healthy
+62,Male,Runny nose,117,39.4,151/119,Healthy
+26,Female,Runny nose,90,37.5,119/96,Healthy
+25,Male,Body ache,72,37.1,107/118,Healthy
+19,Male,Fatigue,115,37.7,142/103,Healthy
+19,Male,Cough,88,37.9,146/86,Bronchitis
+58,Female,Fever,87,37.6,179/105,Healthy
+20,Male,Cough,90,36.3,171/91,Cold
+46,Female,Fever,62,36.7,167/90,Healthy
+34,Male,Headache,60,39.1,151/99,Healthy
+61,Female,Shortness of breath,119,37.6,177/94,Healthy
+44,Female,Sore throat,84,39.3,164/108,Healthy
+34,Female,Runny nose,69,39.0,155/78,Healthy
+34,Female,Body ache,90,39.3,123/103,Flu
+75,Male,Sore throat,85,36.3,176/93,Healthy
+62,Female,Headache,68,38.5,178/64,Flu
+22,Female,Shortness of breath,113,35.6,156/69,Healthy
+74,Female,Cough,94,38.9,133/98,Healthy
+31,Male,Fever,73,38.5,90/95,Flu
+60,Female,Shortness of breath,65,36.2,130/91,Healthy
+59,Male,Fatigue,95,39.0,178/111,Healthy
+66,Female,Fever,114,35.8,140/92,Healthy
+54,Female,Runny nose,71,38.4,162/118,Healthy
+45,Female,Runny nose,93,39.8,141/71,Healthy
+52,Female,Body ache,107,37.1,145/79,Healthy
+76,Male,Fatigue,94,35.6,143/115,Cold
+75,Female,Headache,75,38.7,172/101,Healthy
+35,Female,Shortness of breath,72,40.0,165/77,Flu
+44,Female,Shortness of breath,77,37.9,156/67,Healthy
+77,Male,Headache,98,39.7,123/105,Healthy
+28,Male,Headache,94,36.3,165/86,Healthy
+68,Male,Sore throat,119,36.0,161/65,Healthy
+20,Male,Fever,101,37.8,177/91,Healthy
+26,Male,Sore throat,104,38.0,95/80,Bronchitis
+60,Female,Fatigue,87,37.9,122/117,Healthy
+44,Female,Runny nose,70,35.8,96/72,Healthy
+45,Male,Sore throat,66,39.3,162/94,Flu
+48,Male,Fever,116,39.4,147/84,Pneumonia
+62,Male,Sore throat,79,37.2,146/101,Bronchitis
+43,Male,Fever,104,36.6,124/61,Healthy
+24,Female,Fatigue,106,39.5,128/76,Healthy
+78,Female,Runny nose,97,38.0,146/70,Bronchitis
+64,Female,Sore throat,104,36.7,155/115,Healthy
+60,Male,Fatigue,103,36.2,111/86,Cold
+30,Male,Body ache,115,39.2,135/117,Bronchitis
+67,Female,Shortness of breath,81,39.7,139/62,Healthy
+74,Female,Headache,68,35.9,179/89,Cold
+48,Female,Sore throat,64,36.1,106/100,Cold
+20,Female,Cough,61,37.2,176/114,Bronchitis
+18,Female,Runny nose,101,36.4,147/105,Cold
+71,Male,Body ache,100,35.9,177/102,Cold
+76,Male,Shortness of breath,96,37.4,95/117,Healthy
+35,Male,Sore throat,98,36.8,103/80,Healthy
+72,Female,Fatigue,68,37.2,91/111,Healthy
+45,Female,Fever,116,39.0,107/82,Flu
+64,Female,Fever,66,38.4,132/104,Flu
+66,Male,Body ache,87,35.9,103/72,Healthy
+66,Female,Body ache,116,35.9,131/83,Healthy
+63,Female,Fever,87,38.8,114/68,Flu
+25,Male,Fatigue,108,38.1,163/110,Flu
+40,Female,Fever,108,38.7,124/67,Flu
+61,Male,Body ache,118,38.8,101/61,Healthy
+61,Male,Headache,78,39.9,156/73,Flu
+78,Female,Shortness of breath,96,36.7,137/100,Healthy
+41,Female,Shortness of breath,62,38.6,126/88,Healthy
+20,Female,Headache,104,38.9,146/69,Healthy
+68,Female,Headache,63,39.6,175/67,Flu
+35,Female,Cough,97,37.1,114/90,Healthy
+79,Male,Sore throat,72,38.1,149/74,Healthy
+63,Female,Headache,115,38.3,179/90,Healthy
+24,Female,Runny nose,88,39.3,159/81,Flu
+72,Male,Fatigue,87,36.7,123/69,Healthy
+45,Male,Body ache,100,37.6,170/95,Healthy
+75,Female,Body ache,118,39.0,135/98,Healthy
+77,Male,Shortness of breath,99,35.9,148/101,Bronchitis
+69,Male,Fatigue,73,36.7,164/105,Bronchitis
+24,Male,Fever,81,37.4,170/113,Healthy
+47,Male,Body ache,68,37.3,127/85,Bronchitis
+53,Male,Fever,93,38.8,155/85,Flu
+44,Male,Sore throat,108,35.7,169/84,Healthy
+57,Male,Sore throat,89,39.1,167/84,Healthy
+57,Female,Shortness of breath,98,37.0,138/67,Healthy
+19,Male,Fatigue,68,38.7,175/114,Healthy
+41,Female,Sore throat,114,39.9,137/115,Healthy
+78,Male,Shortness of breath,88,39.5,130/98,Healthy
+55,Female,Cough,71,35.7,111/62,Cold
+18,Male,Fatigue,112,37.5,92/93,Healthy
+18,Male,Shortness of breath,80,37.9,142/109,Healthy
+52,Male,Runny nose,85,39.3,177/74,Healthy
+51,Female,Fatigue,92,35.9,136/88,Healthy
+57,Male,Runny nose,65,35.9,117/108,Healthy
+29,Male,Fatigue,98,38.7,176/114,Bronchitis
+64,Female,Sore throat,74,39.8,151/62,Flu
+74,Male,Cough,116,39.7,143/72,Healthy
+41,Male,Shortness of breath,108,37.4,109/117,Healthy
+57,Male,Body ache,65,37.3,95/73,Healthy
+70,Female,Fatigue,81,36.9,151/117,Bronchitis
+27,Male,Fatigue,60,35.8,176/101,Healthy
+61,Male,Sore throat,85,36.8,152/111,Healthy
+61,Female,Shortness of breath,78,38.0,130/67,Healthy
+45,Female,Headache,109,36.3,137/61,Bronchitis
+20,Female,Runny nose,86,39.2,116/79,Healthy
+19,Male,Fatigue,106,35.9,159/67,Healthy
+24,Male,Fatigue,102,36.0,112/83,Cold
+51,Female,Sore throat,71,38.6,135/89,Flu
+64,Male,Runny nose,82,35.8,91/94,Cold
+71,Male,Fever,64,39.6,119/98,Flu
+52,Female,Shortness of breath,73,36.2,141/60,Cold
+41,Male,Cough,80,36.1,151/83,Bronchitis
+42,Male,Cough,103,36.4,92/115,Cold
+49,Female,Headache,66,36.4,167/104,Healthy
+44,Female,Runny nose,104,39.5,171/84,Pneumonia
+64,Male,Sore throat,101,37.1,128/83,Healthy
+52,Male,Fatigue,86,36.7,109/65,Healthy
+55,Male,Shortness of breath,71,40.0,146/63,Bronchitis
+31,Female,Body ache,70,37.6,141/65,Healthy
+56,Male,Fever,105,35.9,92/116,Cold
+33,Male,Shortness of breath,84,35.5,162/119,Bronchitis
+45,Male,Body ache,80,38.5,170/87,Healthy
+44,Male,Runny nose,104,36.4,123/95,Cold
+41,Female,Fever,107,39.3,139/87,Flu
+27,Male,Cough,73,35.8,147/81,Cold
+73,Male,Fatigue,83,36.6,156/70,Bronchitis
+58,Female,Runny nose,105,38.7,98/100,Healthy
+64,Male,Cough,119,35.7,105/79,Cold
+66,Male,Runny nose,86,36.3,163/64,Bronchitis
+31,Female,Headache,85,38.2,156/95,Healthy
+31,Male,Sore throat,61,35.7,141/119,Cold
+45,Male,Body ache,61,39.4,159/63,Flu
+33,Male,Body ache,94,37.4,137/67,Healthy
+27,Male,Runny nose,105,36.4,174/84,Healthy
+63,Male,Runny nose,92,35.6,101/103,Healthy
+62,Female,Shortness of breath,108,37.4,162/100,Healthy
+43,Female,Fever,82,38.5,132/70,Flu
+78,Male,Fatigue,79,39.4,178/97,Healthy
+38,Male,Shortness of breath,79,38.1,174/112,Healthy
+71,Male,Cough,102,38.9,118/85,Healthy
+54,Female,Shortness of breath,77,38.4,124/103,Flu
+56,Male,Cough,104,35.8,118/79,Cold
+23,Female,Body ache,97,38.8,123/100,Bronchitis
+28,Female,Headache,105,36.3,105/109,Cold
+61,Female,Shortness of breath,102,37.1,148/89,Bronchitis
+52,Male,Fatigue,78,37.3,117/109,Healthy
+29,Male,Runny nose,73,37.4,175/99,Healthy
+44,Female,Runny nose,67,37.8,153/68,Healthy
+29,Male,Headache,87,38.9,167/108,Healthy
+67,Female,Body ache,66,37.4,179/62,Healthy
+72,Male,Shortness of breath,84,36.3,104/89,Cold
+59,Female,Headache,106,40.0,167/76,Pneumonia
+30,Male,Runny nose,61,39.9,163/93,Flu
+54,Male,Shortness of breath,73,37.3,122/63,Healthy
+41,Female,Headache,114,39.0,108/97,Healthy
+53,Female,Shortness of breath,92,39.5,110/105,Bronchitis
+44,Female,Body ache,65,36.1,138/81,Bronchitis
+40,Male,Headache,68,39.2,124/67,Healthy
+58,Female,Runny nose,83,37.9,178/111,Healthy
+47,Male,Headache,91,36.5,142/72,Healthy
+70,Male,Headache,88,36.7,133/100,Healthy
+47,Female,Cough,98,38.0,175/100,Bronchitis
+46,Female,Fever,66,39.8,91/76,Flu
+31,Male,Cough,85,37.2,167/74,Bronchitis
+68,Female,Fever,65,39.2,127/89,Flu
+46,Female,Body ache,89,39.3,148/97,Healthy
+48,Male,Sore throat,117,38.1,135/78,Bronchitis
+71,Male,Fever,93,39.2,150/63,Flu
+26,Female,Headache,105,39.1,114/83,Healthy
+57,Female,Body ache,82,37.2,132/62,Healthy
+56,Male,Sore throat,115,38.6,169/80,Flu
+78,Female,Shortness of breath,70,35.8,136/101,Healthy
+25,Female,Sore throat,79,39.6,103/70,Flu
+38,Female,Headache,83,36.9,105/105,Bronchitis
+79,Male,Cough,82,37.8,179/87,Healthy
+23,Male,Body ache,63,36.5,169/111,Bronchitis
+32,Female,Headache,90,37.2,115/106,Healthy
+34,Male,Shortness of breath,74,38.3,142/87,Healthy
+71,Male,Fatigue,110,37.5,173/77,Healthy
+64,Male,Runny nose,109,38.8,127/84,Healthy
+23,Male,Runny nose,111,36.5,98/91,Bronchitis
+62,Female,Cough,92,38.9,125/103,Bronchitis
+24,Female,Fever,65,38.0,174/76,Healthy
+69,Female,Headache,79,38.6,91/96,Flu
+67,Male,Headache,102,38.4,121/64,Flu
+45,Female,Fever,89,36.8,159/72,Healthy
+32,Male,Runny nose,119,35.6,115/108,Cold
+42,Female,Headache,78,36.7,123/114,Bronchitis
+68,Female,Headache,73,37.8,116/119,Healthy
+56,Female,Shortness of breath,81,36.6,103/80,Bronchitis
+53,Female,Runny nose,103,36.3,177/97,Healthy
+48,Female,Body ache,105,37.4,143/69,Healthy
+51,Male,Fever,87,38.5,95/84,Flu
+20,Female,Fatigue,63,38.7,119/70,Bronchitis
+42,Female,Cough,80,38.7,127/89,Bronchitis
+73,Female,Shortness of breath,84,38.6,165/95,Healthy
+26,Female,Shortness of breath,67,39.9,166/104,Healthy
+23,Female,Cough,60,35.6,120/95,Bronchitis
+32,Female,Fever,90,37.8,150/81,Healthy
+62,Female,Fever,100,39.6,170/110,Flu
+28,Female,Headache,116,37.5,104/97,Healthy
+49,Female,Fatigue,84,37.5,141/88,Bronchitis
+29,Male,Sore throat,94,36.5,158/101,Bronchitis
+54,Female,Sore throat,81,39.1,154/111,Healthy
+73,Female,Cough,119,37.1,147/86,Healthy
+72,Female,Cough,87,37.1,174/106,Healthy
+42,Male,Cough,110,39.6,157/67,Healthy
+62,Female,Fatigue,73,39.1,160/118,Flu
+44,Male,Shortness of breath,75,37.4,94/75,Healthy
+33,Female,Cough,93,38.0,117/65,Bronchitis
+59,Female,Sore throat,71,38.4,176/119,Flu
+20,Male,Shortness of breath,109,39.8,137/114,Healthy
+54,Female,Fever,89,37.8,152/89,Bronchitis
+46,Female,Runny nose,63,39.6,149/115,Healthy
+40,Female,Cough,68,36.8,136/67,Healthy
+46,Male,Fever,91,37.5,110/61,Healthy
+71,Female,Runny nose,112,38.8,125/108,Healthy
+60,Male,Sore throat,75,39.9,118/113,Bronchitis
+25,Male,Cough,110,39.1,132/66,Bronchitis
+49,Female,Shortness of breath,90,37.1,153/96,Healthy
+71,Male,Body ache,106,35.9,98/77,Healthy
+61,Female,Fever,85,36.7,126/91,Healthy
+23,Female,Body ache,113,38.8,113/75,Bronchitis
+69,Female,Shortness of breath,119,38.2,164/60,Bronchitis
+31,Male,Headache,112,35.7,136/80,Cold
+39,Male,Sore throat,104,39.1,92/83,Pneumonia
+55,Male,Body ache,81,39.8,121/108,Flu
+46,Female,Fatigue,74,37.5,166/101,Healthy
+77,Female,Shortness of breath,73,36.7,100/85,Healthy
+64,Female,Runny nose,71,37.0,93/66,Healthy
+56,Female,Shortness of breath,101,39.8,175/88,Healthy
+48,Female,Fever,95,37.3,178/96,Healthy
+32,Female,Shortness of breath,117,35.9,134/93,Healthy
+19,Female,Body ache,117,36.4,133/74,Cold
+35,Female,Sore throat,114,36.7,130/75,Healthy
+67,Male,Fatigue,73,36.3,129/91,Cold
+20,Male,Fatigue,90,38.5,158/109,Healthy
+33,Male,Body ache,71,35.6,149/69,Healthy
+41,Male,Headache,93,39.2,168/115,Flu
+41,Female,Body ache,70,37.9,121/75,Healthy
+50,Female,Fatigue,66,35.6,178/114,Healthy
+53,Female,Fatigue,73,39.0,165/94,Healthy
+31,Male,Runny nose,79,36.6,156/60,Bronchitis
+19,Female,Fever,99,37.0,136/105,Healthy
+76,Male,Body ache,104,39.7,172/103,Pneumonia
+65,Female,Fatigue,115,37.5,125/106,Healthy
+35,Female,Fatigue,104,39.2,150/76,Flu
+72,Female,Sore throat,102,39.7,141/93,Flu
+50,Female,Headache,94,39.3,112/74,Healthy
+31,Female,Headache,115,38.7,117/79,Healthy
+51,Male,Fatigue,115,38.0,169/106,Healthy
+35,Male,Body ache,69,39.2,131/111,Flu
+76,Male,Cough,100,37.2,105/78,Bronchitis
+23,Male,Shortness of breath,117,36.0,134/109,Healthy
+42,Male,Fatigue,84,39.0,141/94,Healthy
+45,Male,Shortness of breath,69,36.4,163/70,Healthy
+42,Male,Fatigue,106,38.4,151/90,Healthy
+39,Female,Cough,65,36.0,156/98,Bronchitis
+32,Female,Sore throat,100,39.9,154/90,Healthy
+48,Male,Fatigue,119,39.3,173/70,Healthy
+61,Female,Headache,76,39.5,145/66,Flu
+20,Female,Shortness of breath,72,39.4,140/77,Healthy
+72,Female,Fever,75,37.1,139/66,Healthy
+78,Male,Fatigue,119,35.8,90/72,Healthy
+19,Female,Body ache,70,36.8,115/63,Healthy
+50,Female,Fever,64,37.7,143/89,Healthy
+62,Male,Shortness of breath,77,37.8,117/70,Healthy
+58,Male,Cough,89,39.4,172/117,Healthy
+42,Female,Shortness of breath,78,38.5,154/89,Healthy
+68,Female,Headache,91,38.1,135/106,Flu
+23,Male,Sore throat,101,38.4,151/82,Healthy
+58,Female,Runny nose,113,39.8,168/73,Healthy
+52,Male,Cough,79,37.5,164/63,Bronchitis
+23,Male,Body ache,66,37.4,92/100,Healthy
+76,Female,Headache,93,39.1,159/96,Healthy
+62,Male,Cough,83,39.4,123/65,Bronchitis
+55,Female,Sore throat,87,38.3,159/113,Healthy
+58,Female,Runny nose,106,36.9,159/107,Healthy
+74,Female,Shortness of breath,76,36.1,91/78,Healthy
+24,Female,Headache,76,39.3,114/62,Healthy
+33,Male,Body ache,102,37.6,150/93,Healthy
+25,Male,Fatigue,73,37.1,152/96,Healthy
+53,Male,Sore throat,110,37.5,143/110,Healthy
+70,Female,Fatigue,117,36.2,131/74,Healthy
+25,Male,Fatigue,105,39.9,152/73,Flu
+64,Female,Cough,95,37.9,93/65,Healthy
+39,Female,Sore throat,100,38.0,93/90,Healthy
+53,Female,Fever,96,37.9,161/101,Healthy
+54,Female,Sore throat,102,37.5,119/109,Bronchitis
+24,Female,Sore throat,106,36.8,113/71,Healthy
+30,Male,Headache,75,36.2,154/61,Healthy
+31,Male,Body ache,68,36.5,99/78,Healthy
+69,Female,Cough,107,39.8,173/92,Flu
+70,Female,Cough,76,36.6,108/105,Healthy
+57,Male,Runny nose,105,39.7,103/93,Healthy
+36,Male,Sore throat,97,36.8,129/92,Healthy
+79,Male,Fatigue,64,39.3,114/117,Healthy
+36,Female,Headache,81,36.5,98/96,Healthy
+67,Male,Fatigue,118,38.6,123/78,Flu
+57,Male,Fever,84,36.9,133/68,Healthy
+28,Female,Shortness of breath,109,36.7,109/108,Healthy
+31,Female,Shortness of breath,77,37.0,151/84,Healthy
+59,Female,Runny nose,66,38.3,94/100,Healthy
+45,Female,Headache,117,37.6,119/81,Healthy
+77,Male,Fatigue,117,38.4,172/102,Flu
+78,Male,Body ache,88,38.0,159/75,Healthy
+36,Female,Runny nose,114,36.8,173/108,Healthy
+66,Female,Fatigue,90,35.6,113/74,Healthy
+77,Male,Fever,61,39.5,121/94,Flu
+47,Female,Runny nose,119,36.8,127/82,Healthy
+26,Male,Sore throat,101,35.6,93/104,Bronchitis
+75,Male,Sore throat,82,36.4,99/78,Healthy
+45,Female,Shortness of breath,72,39.5,167/91,Flu
+52,Female,Cough,113,38.3,168/118,Healthy
+33,Female,Fatigue,112,38.5,137/118,Healthy
+52,Male,Shortness of breath,98,35.6,112/96,Cold
+60,Male,Shortness of breath,119,39.7,96/66,Pneumonia
+49,Male,Runny nose,81,39.0,117/110,Healthy
+75,Male,Shortness of breath,94,37.4,154/89,Healthy
+66,Male,Body ache,108,39.5,98/84,Healthy
+23,Male,Shortness of breath,117,37.1,155/100,Healthy
+56,Male,Headache,84,36.5,145/68,Healthy
+30,Male,Sore throat,65,39.7,167/106,Healthy
+27,Female,Cough,72,37.0,117/79,Bronchitis
+59,Female,Fever,92,38.8,127/60,Flu
+24,Female,Body ache,95,38.5,109/60,Bronchitis
+44,Female,Body ache,95,38.9,101/113,Healthy
+59,Female,Fever,76,38.6,116/107,Flu
+60,Female,Shortness of breath,89,36.2,163/66,Cold
+71,Male,Sore throat,75,36.2,127/76,Cold
+78,Male,Fatigue,88,36.9,156/112,Healthy
+46,Female,Runny nose,83,38.1,159/117,Healthy
+56,Female,Sore throat,99,36.1,117/79,Healthy
+25,Male,Cough,111,37.1,160/104,Healthy
+39,Male,Body ache,97,38.8,108/114,Healthy
+45,Female,Body ache,76,36.9,136/119,Bronchitis
+23,Female,Runny nose,110,35.8,152/67,Cold
+19,Female,Fever,94,39.3,160/111,Flu
+74,Female,Shortness of breath,61,38.1,178/62,Healthy
+76,Female,Body ache,117,38.2,100/101,Healthy
+49,Female,Fever,73,39.5,105/100,Flu
+64,Female,Fatigue,107,39.5,136/100,Healthy
+58,Female,Sore throat,64,36.3,168/101,Bronchitis
+55,Male,Fever,72,38.3,92/92,Flu
+77,Female,Shortness of breath,96,38.2,169/95,Flu
+25,Female,Cough,93,37.5,138/66,Bronchitis
+42,Female,Runny nose,101,38.7,90/109,Healthy
+37,Female,Shortness of breath,111,39.9,138/78,Pneumonia
+56,Female,Cough,101,36.3,163/65,Cold
+48,Female,Sore throat,67,37.8,157/84,Healthy
+47,Female,Cough,61,39.1,159/63,Bronchitis
+51,Female,Sore throat,73,37.6,95/90,Healthy
+33,Female,Shortness of breath,72,39.1,127/75,Healthy
+60,Male,Sore throat,96,39.0,122/82,Healthy
+41,Male,Body ache,112,38.5,139/105,Healthy
+66,Male,Fever,105,35.7,122/98,Cold
+40,Male,Shortness of breath,76,38.6,151/111,Flu
+26,Female,Fever,75,39.8,115/103,Flu
+67,Male,Body ache,91,37.5,137/61,Healthy
+22,Female,Fever,63,36.5,167/83,Healthy
+43,Male,Headache,114,39.9,144/72,Healthy
+48,Female,Sore throat,110,37.7,155/94,Bronchitis
+31,Female,Fatigue,99,37.2,94/97,Bronchitis
+66,Female,Fever,113,39.2,173/76,Flu
+79,Female,Fever,76,39.6,98/97,Flu
+52,Male,Headache,109,36.1,112/105,Cold
+45,Male,Headache,80,37.4,127/78,Healthy
+59,Male,Headache,80,38.9,127/100,Bronchitis
+20,Female,Cough,98,36.3,175/82,Cold
+33,Female,Cough,83,36.4,94/62,Bronchitis
+48,Female,Body ache,73,38.6,147/109,Healthy
+73,Male,Fever,92,37.1,102/110,Healthy
+46,Female,Shortness of breath,101,39.7,120/70,Healthy
+74,Female,Body ache,108,39.7,143/65,Flu
+29,Male,Cough,72,37.7,149/115,Bronchitis
+67,Male,Sore throat,76,39.5,117/69,Healthy
+37,Female,Headache,65,37.5,150/116,Healthy
+62,Male,Shortness of breath,71,39.1,173/91,Flu
+50,Male,Shortness of breath,83,38.8,177/95,Bronchitis
+46,Female,Shortness of breath,78,38.8,156/87,Flu
+20,Male,Headache,88,37.7,174/103,Bronchitis
+44,Male,Runny nose,64,37.8,121/83,Healthy
+38,Female,Shortness of breath,95,37.2,171/94,Healthy
+69,Male,Runny nose,71,38.1,151/96,Flu
+60,Male,Sore throat,82,39.3,159/97,Healthy
+58,Male,Body ache,73,39.7,158/111,Healthy
+64,Male,Headache,104,38.4,175/69,Bronchitis
+36,Male,Sore throat,95,39.9,148/74,Healthy
+28,Male,Fever,98,35.6,169/74,Healthy
+73,Female,Runny nose,95,39.8,134/105,Healthy
+30,Female,Shortness of breath,60,36.9,178/85,Healthy
+42,Male,Runny nose,64,35.9,126/99,Healthy
+39,Female,Headache,106,39.2,125/76,Flu
+50,Female,Fatigue,89,38.2,158/68,Healthy
+34,Female,Headache,105,39.5,128/70,Healthy
+45,Female,Fatigue,112,38.1,173/65,Healthy
+38,Male,Headache,94,35.5,105/91,Cold
+75,Male,Sore throat,73,35.7,122/70,Healthy
+40,Male,Cough,91,36.5,153/105,Healthy
+73,Female,Cough,100,36.4,167/72,Bronchitis
+46,Male,Headache,93,39.5,142/89,Flu
+26,Male,Runny nose,70,39.5,140/105,Flu
+72,Male,Fever,66,38.3,151/68,Flu
+28,Male,Fever,77,37.5,96/60,Bronchitis
+26,Male,Fever,75,38.1,129/116,Flu
+31,Female,Body ache,102,39.0,164/104,Bronchitis
+30,Male,Runny nose,85,38.9,172/94,Bronchitis
+60,Male,Runny nose,72,36.7,173/97,Healthy
+51,Female,Fatigue,95,35.6,154/116,Cold
+70,Male,Cough,65,36.3,115/92,Bronchitis
+77,Female,Headache,71,35.7,106/118,Healthy
+43,Male,Runny nose,79,39.9,154/97,Healthy
+25,Male,Cough,90,39.2,161/81,Flu
+76,Male,Runny nose,66,36.5,156/104,Bronchitis
+61,Female,Headache,90,37.1,90/96,Healthy
+35,Female,Body ache,65,37.0,145/68,Healthy
+27,Female,Cough,102,37.8,153/95,Bronchitis
+52,Male,Sore throat,101,37.7,93/61,Healthy
+64,Male,Shortness of breath,92,37.4,161/68,Healthy
+18,Male,Headache,96,36.3,99/91,Cold
+47,Male,Sore throat,63,35.6,92/83,Cold
+26,Female,Sore throat,79,38.8,120/76,Flu
+46,Female,Sore throat,105,36.3,114/99,Cold
+33,Male,Runny nose,73,39.8,139/119,Bronchitis
+23,Male,Shortness of breath,113,36.1,150/88,Bronchitis
+34,Female,Body ache,94,35.9,164/107,Cold
+67,Male,Cough,76,39.9,160/77,Healthy
+77,Male,Runny nose,115,40.0,164/112,Bronchitis
+34,Female,Sore throat,110,36.6,109/108,Healthy
+20,Female,Fever,96,37.3,98/113,Healthy
+37,Female,Sore throat,117,39.5,158/74,Healthy
+29,Female,Cough,107,35.5,97/60,Bronchitis
+70,Female,Fatigue,83,37.6,111/117,Healthy
+67,Male,Fever,76,37.5,114/82,Healthy
+42,Male,Fatigue,71,38.6,163/66,Healthy
+18,Male,Runny nose,86,36.5,138/110,Healthy
+67,Male,Runny nose,65,38.0,98/111,Healthy
+70,Female,Cough,88,38.7,157/69,Bronchitis
+26,Female,Sore throat,107,36.5,132/84,Healthy
+25,Male,Runny nose,113,36.4,163/114,Cold
+43,Female,Runny nose,76,38.8,104/71,Healthy
+54,Male,Sore throat,90,38.2,151/84,Healthy
+67,Female,Headache,99,39.3,167/65,Healthy
+50,Female,Runny nose,98,35.9,144/90,Healthy
+24,Female,Headache,66,36.2,177/112,Healthy
+52,Male,Shortness of breath,63,38.8,167/72,Flu
+23,Female,Cough,88,36.0,103/70,Bronchitis
+64,Male,Fever,84,37.3,107/84,Healthy
+55,Male,Headache,118,40.0,143/113,Healthy
+31,Male,Cough,85,37.4,125/94,Healthy
+71,Male,Runny nose,112,39.5,126/111,Bronchitis
+71,Female,Fever,92,36.1,161/72,Cold
+60,Male,Cough,115,37.2,116/86,Healthy
+60,Female,Headache,110,37.9,101/115,Healthy
+57,Female,Runny nose,65,38.0,135/73,Healthy
+37,Male,Runny nose,79,38.0,140/89,Healthy
+65,Female,Fever,112,36.9,131/82,Healthy
+51,Female,Headache,97,36.2,168/98,Healthy
+41,Female,Runny nose,107,37.1,178/103,Healthy
+26,Female,Headache,115,36.3,156/80,Healthy
+19,Male,Fever,76,38.5,109/95,Flu
+44,Male,Cough,84,37.3,147/97,Healthy
+69,Female,Headache,89,39.4,123/74,Flu
+57,Male,Shortness of breath,116,39.3,160/96,Healthy
+38,Female,Runny nose,112,36.6,136/101,Bronchitis
+27,Male,Body ache,95,38.9,130/62,Flu
+32,Female,Headache,84,37.9,172/110,Bronchitis
+31,Female,Fever,78,38.2,99/115,Flu
+55,Male,Fatigue,107,36.1,149/65,Healthy
+71,Female,Sore throat,119,35.5,152/112,Healthy
+36,Female,Sore throat,79,36.5,175/95,Healthy
+62,Male,Runny nose,84,35.9,130/90,Healthy
+52,Female,Body ache,83,38.6,179/82,Healthy
+59,Male,Cough,90,38.6,100/77,Healthy
+52,Male,Fatigue,87,39.8,167/83,Bronchitis
+55,Female,Fever,89,36.5,172/84,Healthy
+46,Male,Body ache,115,36.5,158/84,Healthy
+22,Female,Fatigue,101,36.3,123/65,Healthy
+42,Male,Body ache,114,36.5,156/108,Healthy
+63,Male,Runny nose,101,37.3,165/107,Healthy
+60,Male,Sore throat,71,35.7,161/79,Cold
+74,Male,Body ache,102,37.3,97/60,Healthy
+56,Female,Fever,104,37.6,99/77,Bronchitis
+69,Male,Cough,64,36.5,147/119,Bronchitis
+43,Male,Body ache,84,39.3,110/85,Flu
+68,Female,Cough,103,35.6,163/114,Bronchitis
+51,Female,Cough,97,39.8,171/108,Healthy
+74,Female,Shortness of breath,69,38.7,146/79,Healthy
+70,Male,Headache,80,36.0,161/109,Cold
+67,Female,Headache,84,38.9,107/115,Flu
+69,Female,Body ache,71,36.7,165/103,Bronchitis
+44,Male,Runny nose,119,38.5,129/65,Healthy
+32,Male,Fatigue,69,38.0,143/85,Healthy
+33,Female,Shortness of breath,71,36.9,174/74,Bronchitis
+27,Male,Runny nose,67,36.7,126/90,Healthy
+28,Female,Fever,70,37.0,145/73,Healthy
+63,Male,Fatigue,114,40.0,105/75,Bronchitis
+62,Male,Body ache,75,39.1,120/96,Healthy
+67,Male,Shortness of breath,111,35.8,146/77,Bronchitis
+62,Male,Body ache,105,36.1,132/87,Healthy
+72,Female,Shortness of breath,69,35.8,151/111,Cold
+59,Male,Headache,80,39.6,99/101,Bronchitis
+26,Male,Cough,113,37.6,158/78,Bronchitis
+66,Female,Sore throat,105,39.2,118/115,Flu
+51,Female,Runny nose,85,38.8,174/68,Healthy
+78,Female,Body ache,102,36.0,150/84,Cold
+53,Female,Fever,89,37.3,116/73,Healthy
+54,Female,Runny nose,106,37.2,159/107,Healthy
+63,Male,Body ache,62,38.5,162/109,Healthy
+26,Female,Fever,80,37.4,150/111,Healthy
+24,Male,Body ache,80,39.9,112/91,Healthy
+63,Male,Cough,80,38.8,150/100,Bronchitis
+20,Male,Body ache,96,39.7,153/85,Healthy
+49,Male,Body ache,93,36.8,137/100,Healthy
+65,Female,Fever,65,38.4,143/82,Flu
+21,Female,Cough,89,35.8,138/98,Cold
+34,Female,Runny nose,114,35.6,176/65,Healthy
+59,Female,Headache,86,38.9,169/115,Bronchitis
+33,Male,Body ache,92,37.9,102/75,Healthy
+47,Male,Headache,61,38.5,164/101,Bronchitis
+77,Male,Sore throat,91,36.1,134/93,Bronchitis
+50,Male,Shortness of breath,83,36.0,145/70,Cold
+73,Male,Cough,114,38.9,110/81,Flu
+59,Male,Runny nose,116,38.2,95/105,Pneumonia
+48,Male,Headache,89,39.3,103/98,Healthy
+40,Male,Shortness of breath,95,39.7,165/78,Healthy
+49,Female,Body ache,86,39.1,173/101,Bronchitis
+21,Male,Cough,64,37.6,136/70,Bronchitis
+51,Female,Runny nose,86,38.7,175/94,Healthy
+42,Female,Shortness of breath,105,35.6,108/105,Healthy
+46,Female,Shortness of breath,83,37.8,150/119,Healthy
+64,Male,Sore throat,114,36.5,164/83,Healthy
+21,Female,Headache,117,38.7,162/100,Healthy
+37,Male,Fever,76,36.9,168/117,Healthy
+44,Female,Sore throat,116,39.7,142/77,Healthy
+26,Male,Cough,96,36.5,156/82,Bronchitis
+50,Male,Fatigue,117,35.5,160/85,Bronchitis
+36,Female,Cough,84,36.4,140/74,Bronchitis
+37,Female,Fatigue,71,39.8,157/96,Healthy
+41,Female,Cough,103,35.9,116/106,Cold
+72,Female,Runny nose,91,39.8,124/99,Flu
+64,Male,Sore throat,74,39.1,116/65,Flu
+53,Female,Fever,89,39.1,166/102,Flu
+43,Male,Body ache,82,35.7,140/73,Healthy
+22,Male,Sore throat,109,36.6,134/94,Healthy
+37,Female,Fever,102,37.8,178/114,Healthy
+64,Female,Cough,116,39.6,122/104,Healthy
+42,Male,Cough,87,38.6,97/88,Healthy
+48,Female,Shortness of breath,85,35.5,104/107,Healthy
+52,Male,Fever,119,37.5,141/94,Bronchitis
+68,Male,Headache,86,38.3,140/103,Flu
+40,Male,Cough,82,38.9,169/69,Flu
+31,Female,Fever,92,38.8,152/103,Flu
+38,Female,Cough,103,39.3,164/66,Healthy
+51,Female,Shortness of breath,94,39.4,158/90,Bronchitis
+73,Female,Runny nose,115,38.1,113/107,Flu
+72,Female,Sore throat,98,35.9,97/109,Bronchitis
+61,Female,Headache,82,39.4,141/94,Healthy
+25,Female,Fatigue,109,36.6,114/112,Healthy
+58,Female,Fatigue,98,35.9,116/109,Cold
+47,Male,Fatigue,93,37.0,160/84,Healthy
+30,Male,Fever,98,37.7,121/61,Healthy
+19,Male,Body ache,81,39.7,174/112,Flu
+60,Male,Fever,93,39.0,129/61,Flu
+18,Male,Fever,107,38.2,115/105,Pneumonia
+38,Male,Runny nose,65,39.2,127/112,Flu
+38,Male,Runny nose,116,38.6,170/97,Bronchitis
+79,Male,Body ache,101,38.7,141/118,Flu
+21,Female,Sore throat,78,37.4,138/81,Healthy
+53,Male,Cough,74,36.0,138/74,Cold
+33,Female,Body ache,93,36.6,162/106,Bronchitis
+48,Male,Fever,105,38.8,171/117,Flu
+38,Female,Body ache,103,37.0,175/113,Healthy
+70,Female,Sore throat,74,36.2,147/83,Healthy
+38,Female,Fever,73,38.3,131/73,Flu
+33,Male,Cough,108,38.5,126/60,Bronchitis
+66,Male,Fatigue,104,37.7,169/89,Healthy
+68,Male,Fever,100,38.0,138/77,Bronchitis
+47,Female,Fever,119,39.2,90/76,Pneumonia
+76,Female,Body ache,99,38.3,173/77,Flu
+56,Female,Fatigue,95,38.3,91/80,Flu
+65,Male,Body ache,102,36.2,159/96,Healthy
+67,Male,Fever,77,38.9,176/68,Flu
+30,Female,Fever,118,37.9,120/77,Healthy
+29,Female,Fever,75,36.5,105/108,Healthy
+28,Female,Cough,71,37.3,112/72,Healthy
+30,Male,Body ache,80,38.8,96/70,Healthy
+59,Female,Body ache,73,37.8,122/116,Healthy
+21,Female,Cough,114,36.1,94/63,Bronchitis
+51,Male,Headache,119,37.0,172/119,Healthy
+70,Male,Fever,71,35.9,92/85,Bronchitis
+62,Male,Body ache,68,36.8,114/78,Healthy
+56,Female,Sore throat,91,36.4,102/111,Cold
+37,Male,Runny nose,105,38.8,174/81,Healthy
+60,Male,Shortness of breath,89,36.1,164/110,Cold
+48,Male,Cough,67,39.9,153/78,Bronchitis
+65,Male,Fatigue,86,38.7,124/93,Healthy
+42,Female,Body ache,104,35.9,175/81,Healthy
+42,Male,Sore throat,102,37.5,101/76,Healthy
+67,Female,Fever,116,37.8,106/80,Healthy
+22,Male,Shortness of breath,96,36.8,100/115,Healthy
+47,Male,Runny nose,93,36.0,121/100,Healthy
+36,Female,Headache,101,39.6,90/98,Healthy
+77,Male,Headache,109,38.6,138/89,Healthy
+38,Male,Runny nose,75,37.7,128/111,Healthy
+40,Female,Headache,112,39.6,139/103,Bronchitis
+37,Male,Fatigue,87,35.5,123/82,Healthy
+46,Female,Fatigue,92,39.3,143/70,Flu
+50,Male,Shortness of breath,79,36.8,157/104,Healthy
+54,Female,Headache,79,38.6,160/91,Healthy
+72,Male,Runny nose,74,36.8,161/80,Healthy
+63,Female,Cough,105,37.1,122/63,Bronchitis
+27,Male,Sore throat,98,36.0,170/70,Cold
+60,Male,Fatigue,60,36.2,174/81,Healthy
+70,Male,Fatigue,98,36.2,90/116,Healthy
+59,Male,Headache,82,35.6,98/76,Healthy
+62,Male,Sore throat,70,36.2,163/108,Healthy
+63,Male,Cough,116,37.7,129/118,Healthy
+67,Female,Cough,112,36.3,122/79,Cold
+61,Male,Headache,101,39.7,172/100,Bronchitis
+61,Male,Fatigue,106,37.1,130/85,Healthy
+67,Female,Body ache,107,36.5,119/70,Healthy
+50,Male,Sore throat,60,37.9,119/60,Healthy
+35,Female,Cough,74,36.3,157/95,Cold
+30,Male,Runny nose,109,37.0,133/114,Bronchitis
+45,Female,Body ache,86,37.9,99/65,Healthy
+60,Male,Headache,91,39.0,92/65,Healthy
+65,Male,Sore throat,85,39.3,175/117,Healthy
+20,Female,Cough,96,38.6,93/73,Bronchitis
+74,Male,Runny nose,103,35.7,145/112,Bronchitis
+42,Female,Runny nose,73,39.1,130/102,Healthy
+30,Male,Sore throat,97,36.4,129/77,Healthy
+65,Female,Cough,117,38.9,129/68,Healthy
+27,Female,Body ache,73,39.9,150/65,Flu
+75,Male,Runny nose,116,36.6,161/91,Healthy
+24,Female,Cough,77,36.7,157/60,Bronchitis
+24,Male,Cough,76,35.6,154/70,Cold
+21,Male,Shortness of breath,87,38.2,104/100,Healthy
+64,Female,Headache,90,35.8,162/74,Cold
+69,Female,Fever,96,37.1,95/111,Healthy
+56,Female,Headache,69,39.8,145/71,Bronchitis
+60,Male,Headache,76,37.0,100/71,Healthy
+71,Male,Body ache,75,37.0,156/91,Healthy
+41,Female,Runny nose,104,37.8,165/84,Healthy
+26,Male,Fatigue,85,36.7,163/88,Bronchitis
+47,Female,Runny nose,94,36.7,135/76,Healthy
+52,Male,Sore throat,71,37.6,109/86,Healthy
+56,Male,Fever,90,38.3,115/74,Flu
+75,Male,Sore throat,87,39.5,126/94,Healthy
+24,Male,Runny nose,107,36.3,117/105,Cold
+77,Female,Headache,85,35.6,139/115,Cold
+73,Female,Body ache,94,39.8,92/78,Healthy
+48,Male,Headache,99,35.7,149/73,Bronchitis
+50,Male,Body ache,70,38.7,162/70,Healthy
+48,Female,Fatigue,62,39.0,143/92,Healthy
+60,Male,Fever,108,37.1,178/116,Healthy
+72,Female,Runny nose,78,39.7,102/64,Flu
+79,Male,Body ache,118,36.1,135/107,Healthy
+51,Male,Runny nose,69,37.5,165/87,Healthy
+78,Female,Cough,77,38.8,93/90,Healthy
+27,Male,Fever,94,37.1,167/82,Healthy
+75,Female,Fever,89,36.2,144/76,Cold
+29,Male,Fever,80,38.2,160/85,Flu
+22,Male,Runny nose,79,38.3,154/82,Healthy
+56,Female,Cough,107,36.5,131/71,Healthy
+53,Male,Shortness of breath,91,36.9,137/91,Healthy
+39,Male,Runny nose,106,36.8,113/116,Bronchitis
+37,Female,Body ache,72,37.2,174/86,Healthy
+36,Male,Body ache,96,36.1,168/74,Bronchitis
+40,Female,Shortness of breath,63,37.6,113/73,Healthy
+49,Female,Fever,97,40.0,110/109,Flu
+40,Male,Body ache,90,38.0,156/63,Healthy
+71,Male,Body ache,106,36.7,99/90,Healthy
+19,Male,Shortness of breath,82,36.3,99/61,Cold
+28,Male,Shortness of breath,72,37.0,111/73,Healthy
+19,Female,Shortness of breath,93,36.6,167/108,Healthy
+66,Female,Cough,118,39.1,144/76,Healthy
+59,Male,Shortness of breath,89,35.8,97/85,Cold
+24,Female,Cough,105,39.6,122/91,Bronchitis
+46,Male,Headache,66,39.8,164/112,Healthy
+22,Female,Runny nose,67,37.6,154/74,Healthy
+58,Male,Fatigue,111,38.3,162/80,Healthy
+23,Male,Body ache,84,37.6,93/115,Healthy
+28,Male,Fever,93,35.9,94/67,Healthy
+76,Female,Fatigue,107,36.1,128/116,Cold
+73,Female,Fatigue,60,38.5,154/76,Healthy
+70,Female,Fever,83,38.6,175/71,Flu
+46,Male,Sore throat,92,38.7,99/61,Healthy
+51,Male,Fever,101,38.5,172/60,Pneumonia
+76,Female,Sore throat,66,35.8,112/69,Healthy
+68,Female,Shortness of breath,95,35.9,136/92,Cold
+25,Female,Headache,104,39.4,91/66,Healthy
+20,Female,Shortness of breath,93,36.2,167/106,Bronchitis
+52,Male,Cough,76,39.0,132/114,Healthy
+51,Male,Runny nose,116,39.6,159/110,Bronchitis
+28,Female,Fever,73,38.1,140/99,Flu
+31,Female,Cough,100,37.7,125/60,Bronchitis
+34,Male,Cough,102,38.2,139/72,Flu
+71,Male,Fatigue,97,37.3,105/116,Healthy
+20,Female,Body ache,67,39.5,105/63,Bronchitis
+26,Male,Cough,70,35.6,150/69,Bronchitis
+66,Male,Headache,95,39.5,158/108,Healthy
+23,Female,Fever,73,36.1,157/113,Healthy
+68,Male,Sore throat,62,39.2,116/61,Flu
+22,Female,Shortness of breath,72,40.0,165/92,Healthy
+44,Female,Runny nose,112,38.5,162/84,Bronchitis
+70,Female,Runny nose,61,38.2,129/112,Flu
+59,Male,Cough,73,37.5,179/117,Bronchitis
+21,Male,Fatigue,70,37.5,107/72,Healthy
+69,Male,Shortness of breath,69,38.7,97/117,Bronchitis
+25,Male,Cough,64,39.0,164/114,Bronchitis
+74,Female,Headache,89,38.5,129/70,Bronchitis
+61,Male,Fever,77,38.0,167/68,Healthy
+36,Female,Fatigue,111,38.7,108/67,Healthy
+67,Male,Body ache,69,35.6,119/68,Bronchitis
+43,Male,Fatigue,95,39.6,148/60,Healthy
+58,Female,Fever,90,36.2,103/100,Bronchitis
+61,Male,Runny nose,109,38.6,169/104,Healthy
+49,Female,Shortness of breath,74,37.7,113/85,Healthy
+41,Female,Body ache,89,38.4,169/73,Healthy
+51,Male,Headache,86,36.3,130/88,Bronchitis
+33,Male,Fatigue,114,37.7,110/71,Bronchitis
+59,Male,Sore throat,87,39.9,115/97,Bronchitis
+45,Male,Cough,86,35.9,138/69,Cold
+20,Male,Body ache,76,38.7,128/64,Healthy
+64,Female,Headache,81,40.0,175/84,Healthy
+51,Female,Body ache,66,37.1,111/72,Healthy
+22,Female,Body ache,67,35.5,104/95,Bronchitis
+46,Female,Fatigue,74,37.4,117/76,Healthy
+28,Female,Body ache,107,36.5,147/81,Healthy
+78,Female,Shortness of breath,81,38.2,95/70,Healthy
+76,Female,Shortness of breath,99,36.1,176/111,Cold
+49,Female,Fever,114,39.7,131/106,Flu
+35,Female,Fever,97,37.8,166/92,Healthy
+75,Female,Sore throat,83,38.6,126/65,Healthy
+53,Female,Fatigue,103,36.3,165/84,Cold
+24,Female,Fever,89,37.2,94/96,Bronchitis
+75,Male,Runny nose,60,39.2,134/106,Healthy
+36,Female,Fatigue,102,35.7,154/92,Cold
+23,Male,Cough,62,38.5,179/115,Bronchitis
+49,Female,Sore throat,104,40.0,137/100,Pneumonia
+25,Male,Headache,116,39.3,94/99,Flu
+49,Female,Runny nose,71,36.5,125/115,Healthy
+47,Male,Body ache,61,39.0,154/97,Bronchitis
+76,Female,Body ache,78,37.3,91/61,Healthy
+79,Female,Runny nose,101,38.7,101/71,Flu
+58,Male,Shortness of breath,64,36.6,174/98,Bronchitis
+50,Female,Headache,80,36.0,106/78,Healthy
+43,Male,Sore throat,119,39.8,99/115,Healthy
+56,Female,Fever,91,35.5,167/110,Healthy
+43,Female,Shortness of breath,111,38.4,132/93,Flu
+21,Male,Shortness of breath,62,38.2,138/117,Healthy
+26,Female,Runny nose,94,36.4,100/86,Healthy
+32,Male,Fever,112,36.3,117/89,Healthy
+47,Female,Headache,61,35.5,169/66,Cold
+27,Female,Shortness of breath,105,37.3,176/85,Healthy
+43,Female,Fatigue,105,36.5,120/109,Healthy
+53,Female,Cough,62,40.0,103/67,Flu
+59,Female,Sore throat,75,36.7,109/105,Healthy
+55,Female,Cough,65,39.9,98/86,Bronchitis
+54,Male,Body ache,65,36.7,135/118,Healthy
+61,Female,Cough,76,37.5,91/73,Bronchitis
+36,Female,Shortness of breath,116,36.6,164/105,Bronchitis
+76,Female,Cough,96,39.1,139/77,Bronchitis
+76,Male,Sore throat,94,35.7,94/97,Bronchitis
+24,Male,Body ache,67,39.5,177/86,Healthy
+70,Male,Sore throat,62,37.4,122/81,Healthy
+49,Male,Fatigue,82,37.0,163/72,Healthy
+65,Female,Fever,113,38.4,137/105,Pneumonia
+65,Female,Body ache,115,35.5,162/118,Healthy
+55,Male,Cough,70,36.0,108/112,Cold
+63,Female,Headache,78,39.2,145/68,Flu
+28,Female,Runny nose,60,37.6,146/83,Healthy
+64,Female,Runny nose,119,39.0,130/90,Healthy
+70,Female,Fever,94,36.1,136/90,Healthy
+42,Female,Body ache,66,36.5,179/60,Bronchitis
+29,Male,Fever,79,38.1,103/100,Flu
+63,Female,Runny nose,69,35.5,166/76,Healthy
+46,Male,Fatigue,72,35.8,120/66,Healthy
+23,Male,Fatigue,92,36.7,100/105,Healthy
+59,Female,Fatigue,94,38.3,94/91,Healthy
+50,Female,Headache,98,36.8,100/76,Healthy
+21,Female,Headache,74,37.2,172/105,Bronchitis
+63,Female,Fever,90,38.2,92/112,Flu
+19,Female,Shortness of breath,117,39.6,152/93,Healthy
+27,Male,Cough,94,37.1,90/99,Healthy
+43,Female,Headache,71,38.2,156/115,Healthy
+31,Male,Fever,89,37.8,137/92,Healthy
+50,Male,Fever,100,37.0,144/76,Healthy
+29,Male,Cough,75,37.5,146/103,Healthy
+73,Female,Runny nose,113,37.6,93/93,Healthy
+47,Male,Cough,66,39.0,94/86,Bronchitis
+19,Male,Headache,75,35.6,171/70,Bronchitis
+78,Male,Shortness of breath,79,38.6,107/65,Healthy
+58,Male,Headache,101,38.7,143/101,Healthy
+64,Female,Cough,84,36.8,156/87,Healthy
+58,Male,Cough,82,36.0,133/110,Healthy
+70,Female,Runny nose,101,40.0,114/93,Bronchitis
+32,Male,Fever,97,38.9,167/68,Flu
+70,Female,Fever,100,39.6,134/88,Flu
+45,Male,Sore throat,112,39.0,113/107,Healthy
+24,Female,Fever,75,37.5,163/82,Healthy
+77,Male,Cough,114,38.5,152/100,Flu
+45,Male,Runny nose,64,39.8,104/76,Healthy
+34,Male,Cough,93,38.0,132/65,Healthy
+37,Male,Body ache,87,40.0,169/102,Healthy
+41,Male,Fever,61,38.9,131/115,Flu
+65,Male,Headache,94,35.6,114/67,Cold
+47,Female,Headache,75,35.8,113/71,Cold
+68,Male,Cough,93,36.2,136/94,Cold
+25,Male,Cough,119,38.8,174/116,Flu
+45,Male,Shortness of breath,93,36.0,106/86,Cold
+26,Male,Fever,109,37.7,107/111,Healthy
+33,Male,Cough,80,37.3,149/77,Healthy
+59,Male,Fever,88,38.1,104/90,Flu
+62,Male,Shortness of breath,93,37.7,146/94,Healthy
+19,Female,Body ache,80,37.2,124/105,Healthy
+47,Male,Shortness of breath,77,36.0,167/84,Bronchitis
+45,Male,Shortness of breath,64,36.3,157/62,Healthy
+70,Female,Headache,89,35.7,98/94,Healthy
+58,Female,Fever,77,37.9,148/85,Healthy
+28,Female,Fever,87,39.7,140/110,Flu
+78,Male,Shortness of breath,95,36.2,138/117,Healthy
+52,Male,Runny nose,87,39.7,146/85,Healthy
+22,Female,Sore throat,65,35.6,142/95,Cold
+77,Female,Headache,117,36.3,145/100,Cold
+47,Male,Cough,90,37.8,168/107,Bronchitis
+30,Female,Runny nose,108,38.2,157/106,Healthy
+27,Male,Fatigue,119,39.4,98/106,Healthy
+33,Female,Fever,100,39.2,165/78,Flu
+27,Male,Cough,91,38.8,170/80,Healthy
+18,Female,Runny nose,70,39.5,154/84,Flu
+68,Male,Fatigue,80,35.6,141/111,Bronchitis
+52,Female,Fever,70,36.5,153/68,Healthy
+55,Male,Sore throat,118,38.2,148/83,Healthy
+26,Male,Fever,89,35.6,157/100,Bronchitis
+22,Female,Headache,98,38.9,135/64,Healthy
+38,Female,Sore throat,64,39.2,133/86,Healthy
+50,Male,Shortness of breath,64,35.9,108/93,Cold
+46,Male,Fever,85,37.9,104/60,Healthy
+46,Male,Body ache,61,39.6,160/89,Flu
+63,Male,Sore throat,114,39.3,96/95,Pneumonia
+18,Female,Cough,64,38.5,174/79,Healthy
+50,Male,Body ache,90,38.0,105/67,Healthy
+59,Female,Headache,106,36.5,128/115,Healthy
+41,Female,Shortness of breath,90,39.3,120/92,Flu
+24,Female,Body ache,94,37.4,135/103,Bronchitis
+51,Male,Headache,117,39.6,139/113,Pneumonia
+36,Female,Shortness of breath,82,39.6,122/70,Flu
+41,Male,Fever,82,36.5,146/68,Healthy
+58,Male,Headache,113,38.4,111/98,Bronchitis
+35,Female,Fatigue,90,35.7,133/105,Healthy
+71,Female,Shortness of breath,101,39.2,110/82,Healthy
+56,Female,Fatigue,85,39.2,160/78,Healthy
+54,Female,Fatigue,66,35.8,115/111,Bronchitis
+69,Male,Headache,89,38.5,110/106,Flu
+23,Male,Runny nose,81,36.0,138/68,Healthy
+31,Male,Cough,111,36.1,152/69,Bronchitis
+21,Female,Fever,99,39.7,128/71,Flu
+58,Female,Fever,74,39.8,131/107,Flu
+59,Male,Runny nose,98,38.4,167/106,Flu
+23,Female,Fever,72,39.3,98/90,Flu
+37,Female,Headache,90,38.4,132/64,Healthy
+46,Female,Runny nose,86,38.3,130/96,Flu
+50,Female,Sore throat,74,36.9,174/115,Healthy
+37,Male,Headache,69,38.8,179/91,Bronchitis
+55,Female,Sore throat,107,39.2,99/80,Bronchitis
+25,Female,Sore throat,100,37.8,152/63,Bronchitis
+64,Male,Sore throat,60,39.8,143/89,Healthy
+43,Female,Fever,73,39.7,165/93,Flu
+61,Female,Body ache,89,36.5,116/66,Healthy
+28,Female,Runny nose,104,37.9,104/63,Healthy
+73,Female,Fatigue,119,36.2,176/71,Cold
+18,Female,Body ache,68,36.3,138/102,Cold
+59,Female,Fatigue,77,37.2,174/71,Healthy
+21,Female,Shortness of breath,71,39.2,166/113,Flu
+62,Male,Body ache,113,37.2,153/119,Healthy
+58,Male,Headache,74,36.6,167/76,Healthy
+55,Male,Shortness of breath,74,36.8,141/80,Healthy
+62,Male,Fatigue,90,39.4,146/60,Healthy
+59,Male,Headache,79,37.7,112/94,Healthy
+42,Female,Runny nose,99,37.2,178/103,Healthy
+28,Male,Runny nose,116,39.4,127/102,Bronchitis
+53,Male,Shortness of breath,110,39.0,91/100,Bronchitis
+53,Female,Headache,91,39.2,137/73,Healthy
+22,Female,Runny nose,99,37.0,94/112,Healthy
+48,Male,Shortness of breath,74,36.3,96/93,Healthy
+52,Female,Fever,93,39.4,117/76,Flu
+19,Female,Headache,106,35.5,124/90,Cold
+74,Male,Cough,80,37.7,107/114,Bronchitis
+58,Female,Fatigue,76,36.3,143/66,Healthy
+29,Male,Headache,111,38.6,114/76,Healthy
+49,Female,Fever,72,38.5,165/62,Flu
+37,Male,Runny nose,74,37.4,172/65,Healthy
+32,Male,Cough,81,37.2,161/93,Healthy
+41,Male,Fatigue,112,39.6,146/104,Pneumonia
+69,Male,Fever,103,36.1,172/107,Cold
+67,Female,Shortness of breath,88,39.2,166/110,Healthy
+64,Female,Fever,86,37.3,126/70,Healthy
+57,Male,Body ache,64,39.2,112/115,Healthy
+36,Female,Headache,77,37.7,158/92,Healthy
+74,Male,Headache,100,39.1,142/90,Healthy
+40,Female,Headache,97,37.1,164/85,Healthy
+57,Male,Headache,88,40.0,132/104,Healthy
+31,Female,Runny nose,93,36.5,113/116,Healthy
+29,Female,Headache,88,38.6,143/84,Flu
+44,Male,Cough,87,36.7,90/117,Bronchitis
+56,Male,Fever,111,38.5,147/99,Pneumonia
+39,Male,Fatigue,118,36.9,115/101,Healthy
+30,Male,Cough,101,39.8,167/60,Healthy
+67,Male,Runny nose,61,37.4,113/84,Healthy
+67,Male,Body ache,78,35.6,127/74,Cold
+33,Male,Sore throat,86,39.3,155/90,Flu
+76,Female,Sore throat,62,37.7,179/87,Healthy
+32,Male,Sore throat,99,38.2,98/61,Healthy
+50,Male,Shortness of breath,113,39.3,172/98,Flu
+69,Female,Shortness of breath,61,37.4,91/84,Healthy
+30,Male,Runny nose,70,35.5,90/92,Healthy
+44,Female,Runny nose,95,39.2,149/70,Bronchitis
+24,Male,Sore throat,110,35.6,124/65,Healthy
+48,Female,Cough,87,35.9,107/118,Bronchitis
+24,Male,Shortness of breath,118,37.1,177/73,Healthy
+34,Male,Runny nose,90,39.0,170/84,Flu
+51,Male,Sore throat,65,35.7,115/100,Healthy
+29,Male,Fatigue,119,37.5,98/104,Healthy
+34,Male,Sore throat,91,39.4,108/99,Flu
+77,Male,Shortness of breath,92,36.5,163/101,Healthy
+45,Female,Cough,79,36.8,151/100,Healthy
+39,Female,Headache,104,35.5,91/102,Healthy
+40,Female,Shortness of breath,91,39.2,124/84,Healthy
+74,Female,Fatigue,99,37.3,90/101,Healthy
+38,Female,Body ache,64,39.7,133/105,Bronchitis
+58,Female,Sore throat,80,39.5,145/98,Flu
+38,Female,Fever,62,37.7,153/82,Healthy
+50,Male,Cough,114,36.7,113/74,Bronchitis
+46,Female,Headache,89,36.4,92/65,Healthy
+62,Male,Shortness of breath,100,37.4,103/94,Healthy
+69,Male,Fatigue,79,37.3,158/87,Healthy
+67,Male,Shortness of breath,115,36.3,106/84,Healthy
+56,Male,Cough,90,38.2,146/95,Flu
+26,Male,Headache,83,36.5,117/99,Healthy
+60,Male,Cough,110,36.9,97/117,Bronchitis
+34,Male,Runny nose,69,38.9,171/116,Flu
+34,Male,Headache,113,39.4,147/114,Pneumonia
+63,Female,Cough,77,37.8,147/105,Healthy
+61,Female,Body ache,102,36.7,161/74,Healthy
+38,Male,Cough,93,35.9,96/82,Cold
+28,Male,Runny nose,66,39.1,93/90,Healthy
+24,Male,Body ache,102,39.7,130/113,Healthy
+73,Male,Body ache,93,39.7,167/112,Flu
+62,Male,Body ache,90,36.9,90/62,Healthy
+35,Male,Cough,105,38.9,147/71,Pneumonia
+42,Male,Body ache,80,37.9,142/83,Healthy
+28,Male,Fever,113,36.2,175/99,Cold
+71,Female,Fatigue,86,39.8,146/98,Healthy
+65,Female,Sore throat,81,39.3,165/81,Healthy
+24,Female,Fever,112,36.0,108/78,Healthy
+25,Female,Shortness of breath,82,36.9,150/60,Healthy
+21,Male,Runny nose,97,38.0,133/110,Bronchitis
+58,Male,Headache,78,36.4,114/106,Cold
+53,Female,Cough,68,35.8,136/74,Cold
+24,Female,Fatigue,107,39.7,96/115,Flu
+36,Male,Headache,86,37.5,177/99,Healthy
+40,Female,Cough,77,39.2,119/88,Flu
+66,Female,Sore throat,100,38.6,148/110,Flu
+33,Male,Runny nose,106,39.2,118/113,Flu
+74,Male,Cough,117,39.3,106/81,Flu
+64,Male,Body ache,101,36.7,112/109,Healthy
+74,Male,Body ache,89,36.6,143/67,Healthy
+18,Male,Fever,101,36.4,104/109,Cold
+60,Female,Fever,90,36.8,134/99,Healthy
+62,Male,Sore throat,85,35.8,173/98,Bronchitis
+74,Male,Runny nose,87,36.1,154/103,Cold
+50,Female,Body ache,87,38.4,99/79,Flu
+46,Female,Fatigue,62,36.8,102/113,Healthy
+64,Female,Headache,94,36.8,152/111,Bronchitis
+24,Female,Shortness of breath,73,36.6,167/114,Healthy
+25,Male,Runny nose,63,39.3,161/110,Flu
+64,Female,Fatigue,109,39.1,127/89,Healthy
+28,Male,Sore throat,119,40.0,125/108,Healthy
+59,Male,Cough,76,39.5,176/83,Healthy
+41,Female,Headache,94,38.4,93/91,Flu
+76,Female,Sore throat,61,39.9,144/79,Flu
+74,Male,Body ache,115,36.4,98/62,Bronchitis
+21,Male,Headache,76,36.9,166/101,Healthy
+65,Female,Sore throat,63,37.6,117/103,Healthy
+67,Male,Sore throat,99,38.3,128/109,Healthy
+18,Male,Fever,118,39.2,142/78,Flu
+27,Male,Shortness of breath,118,37.0,98/71,Healthy
+59,Male,Fever,83,39.1,124/74,Flu
+31,Male,Fatigue,86,38.6,123/99,Healthy
+62,Female,Shortness of breath,90,36.0,162/76,Healthy
+36,Female,Sore throat,79,35.6,160/105,Cold
+62,Male,Fatigue,117,37.8,131/90,Bronchitis
+55,Male,Fatigue,77,39.3,99/60,Healthy
+73,Female,Fatigue,98,36.3,174/114,Healthy
+58,Female,Runny nose,104,36.4,131/67,Healthy
+59,Male,Headache,61,39.9,160/64,Flu
+27,Female,Shortness of breath,71,38.4,106/64,Healthy
+34,Male,Body ache,105,37.6,100/118,Healthy
+64,Female,Fatigue,102,36.7,111/89,Healthy
+21,Male,Sore throat,77,39.5,110/97,Flu
+75,Female,Cough,88,38.4,141/72,Flu
+39,Male,Cough,81,37.5,151/102,Bronchitis
+72,Male,Shortness of breath,102,36.5,136/99,Bronchitis
+27,Female,Shortness of breath,76,36.3,129/86,Healthy
+78,Male,Fever,66,39.7,104/101,Flu
+64,Male,Fever,117,38.4,138/101,Flu
+40,Female,Shortness of breath,60,36.5,177/64,Healthy
+23,Male,Fever,60,38.3,101/84,Flu
+20,Male,Fever,67,36.2,95/80,Healthy
+24,Male,Sore throat,88,38.7,113/96,Healthy
+47,Male,Headache,105,39.1,177/86,Healthy
+79,Female,Fever,77,39.9,154/75,Flu
+35,Female,Body ache,74,38.2,176/66,Healthy
+70,Male,Body ache,89,37.6,174/68,Healthy
+53,Male,Fever,113,39.2,144/79,Flu
+76,Female,Fever,64,39.3,117/99,Flu
+20,Female,Cough,94,36.6,112/104,Healthy
+22,Female,Headache,76,39.7,102/66,Bronchitis
+26,Female,Runny nose,110,36.3,93/90,Healthy
+24,Male,Cough,108,37.0,173/66,Bronchitis
+37,Male,Cough,80,36.4,168/70,Healthy
+69,Male,Runny nose,77,40.0,137/101,Bronchitis
+48,Female,Runny nose,70,36.8,138/113,Healthy
+69,Male,Shortness of breath,72,37.1,105/94,Healthy
+51,Male,Shortness of breath,75,36.5,98/80,Healthy
+60,Male,Sore throat,116,38.4,119/111,Flu
+18,Female,Fatigue,106,37.9,130/77,Healthy
+34,Female,Runny nose,94,39.8,164/113,Healthy
+51,Female,Body ache,117,36.4,154/87,Bronchitis
+32,Male,Fever,66,36.1,166/77,Cold
+58,Male,Body ache,102,35.9,127/63,Healthy
+21,Female,Body ache,109,38.3,103/91,Flu
+53,Male,Body ache,67,37.7,124/113,Healthy
+75,Female,Headache,89,36.8,178/90,Healthy
+61,Male,Fatigue,75,37.2,132/71,Healthy
+51,Female,Body ache,114,38.9,115/72,Healthy
+31,Male,Cough,117,37.0,173/100,Bronchitis
+66,Male,Cough,79,38.3,124/84,Flu
+25,Male,Body ache,111,39.5,179/87,Healthy
+40,Female,Body ache,79,39.2,142/72,Healthy
+42,Male,Runny nose,105,38.1,95/77,Bronchitis
+27,Female,Runny nose,60,37.3,112/116,Healthy
+65,Male,Fatigue,70,36.8,154/98,Healthy
+31,Female,Body ache,108,39.4,126/115,Healthy
+46,Female,Fever,72,36.8,153/69,Healthy
+74,Female,Runny nose,72,35.7,179/73,Cold
+34,Male,Body ache,69,38.2,158/71,Flu
+76,Female,Sore throat,77,38.1,163/72,Healthy
+50,Male,Sore throat,105,35.7,142/102,Healthy
+45,Female,Sore throat,78,38.9,146/106,Healthy
+29,Female,Fatigue,70,40.0,120/95,Healthy
+43,Male,Sore throat,115,38.8,163/62,Healthy
+26,Male,Shortness of breath,103,39.2,132/75,Healthy
+70,Female,Cough,62,35.6,162/70,Cold
+19,Male,Cough,75,39.5,154/114,Bronchitis
+79,Male,Shortness of breath,108,39.4,99/107,Healthy
+58,Female,Runny nose,114,39.4,142/93,Pneumonia
+48,Male,Fatigue,114,36.6,179/79,Healthy
+25,Female,Shortness of breath,60,38.2,158/97,Flu
+79,Female,Body ache,96,35.8,93/99,Bronchitis
+63,Male,Sore throat,115,40.0,129/98,Healthy
+35,Male,Cough,90,36.4,105/104,Cold
+36,Male,Fatigue,69,37.4,138/70,Healthy
+43,Male,Cough,61,36.4,156/96,Bronchitis
+72,Female,Runny nose,80,37.8,128/107,Healthy
+46,Female,Fever,96,39.3,112/81,Flu
+71,Male,Headache,93,39.3,128/98,Flu
+21,Male,Sore throat,86,37.0,138/109,Healthy
+20,Male,Shortness of breath,85,36.1,92/82,Cold
+69,Male,Shortness of breath,90,38.6,131/93,Healthy
+40,Male,Sore throat,119,38.7,114/85,Flu
+65,Female,Shortness of breath,103,38.4,106/61,Flu
+41,Female,Sore throat,115,39.3,129/103,Healthy
+46,Male,Sore throat,103,36.1,145/102,Healthy
+52,Female,Fever,114,35.7,160/86,Healthy
+37,Female,Sore throat,100,38.5,163/60,Flu
+66,Female,Cough,91,37.5,140/80,Bronchitis
+50,Male,Runny nose,84,36.6,118/112,Healthy
+45,Female,Runny nose,72,38.4,161/95,Flu
+63,Female,Sore throat,100,36.3,160/95,Healthy
+45,Female,Runny nose,96,39.8,135/60,Flu
+28,Male,Headache,65,36.9,99/115,Bronchitis
+49,Female,Fever,87,39.9,173/96,Flu
+42,Male,Shortness of breath,62,35.7,116/92,Cold
+47,Male,Runny nose,89,37.4,168/106,Healthy
+42,Male,Sore throat,117,37.4,90/93,Bronchitis
+41,Male,Cough,107,36.3,98/78,Healthy
+18,Female,Runny nose,113,35.7,125/117,Healthy
+32,Female,Shortness of breath,116,37.1,115/62,Healthy
+73,Female,Runny nose,111,38.5,141/98,Healthy
+71,Female,Cough,113,37.5,96/90,Bronchitis
+72,Female,Fatigue,69,37.3,114/60,Bronchitis
+27,Male,Body ache,60,39.7,131/60,Flu
+76,Male,Body ache,109,37.0,100/98,Healthy
+26,Female,Runny nose,101,37.8,93/81,Healthy
+46,Male,Headache,93,37.5,96/61,Healthy
+55,Female,Shortness of breath,113,38.7,92/80,Healthy
+41,Female,Shortness of breath,78,38.1,131/81,Healthy
+61,Male,Fever,78,39.3,118/100,Flu
+62,Female,Runny nose,82,38.5,166/89,Healthy
+45,Male,Fatigue,82,39.7,172/102,Healthy
+58,Female,Headache,98,39.5,155/100,Healthy
+27,Male,Sore throat,71,38.7,164/85,Healthy
+23,Female,Fatigue,114,36.7,173/64,Healthy
+38,Female,Sore throat,94,36.9,149/89,Healthy
+78,Female,Fatigue,81,39.7,112/115,Healthy
+25,Female,Fatigue,79,35.6,144/76,Cold
+44,Male,Cough,71,36.7,128/82,Bronchitis
+66,Female,Sore throat,103,36.5,95/71,Healthy
+50,Female,Runny nose,79,36.6,106/83,Healthy
+42,Male,Cough,61,36.3,146/101,Cold
+27,Male,Shortness of breath,71,38.2,125/61,Flu
+74,Female,Headache,106,39.5,109/80,Pneumonia
+26,Female,Fatigue,83,39.2,102/93,Bronchitis
+18,Male,Shortness of breath,85,39.9,128/74,Healthy
+44,Male,Body ache,80,38.0,114/65,Bronchitis
+62,Male,Fever,114,36.5,163/119,Bronchitis
+46,Male,Cough,116,37.0,176/66,Bronchitis
+75,Female,Cough,76,37.0,111/94,Bronchitis
+70,Female,Headache,103,37.6,131/84,Healthy
+22,Male,Body ache,116,37.0,105/97,Healthy
+34,Female,Shortness of breath,89,37.7,146/92,Healthy
+39,Male,Body ache,106,37.9,129/99,Healthy
+49,Female,Headache,64,39.0,94/92,Healthy
+62,Female,Runny nose,69,39.9,122/112,Flu
+50,Female,Cough,81,38.5,121/88,Flu
+53,Male,Headache,70,37.0,158/76,Healthy
+40,Female,Body ache,96,39.3,171/114,Healthy
+63,Female,Cough,78,35.7,165/106,Bronchitis
+35,Male,Runny nose,89,35.8,168/84,Healthy
+40,Male,Sore throat,89,37.1,122/93,Healthy
+26,Female,Body ache,65,40.0,109/75,Healthy
+24,Male,Shortness of breath,62,36.0,132/68,Cold
+30,Female,Body ache,68,35.9,118/88,Healthy
+30,Male,Runny nose,74,39.6,107/112,Bronchitis
+31,Male,Cough,66,38.7,112/72,Flu
+48,Male,Shortness of breath,72,36.0,127/78,Bronchitis
+50,Female,Cough,102,35.7,140/82,Healthy
+75,Female,Runny nose,77,39.9,101/118,Flu
+29,Female,Sore throat,70,35.9,150/88,Healthy
+40,Male,Sore throat,105,35.6,121/91,Cold
+23,Female,Body ache,69,36.3,91/106,Cold
+71,Male,Headache,60,37.9,121/63,Bronchitis
+24,Male,Fever,80,38.5,129/119,Flu
+55,Female,Cough,98,38.1,123/79,Healthy
+55,Female,Headache,105,36.9,131/119,Healthy
+21,Female,Runny nose,108,37.5,125/109,Healthy
+43,Female,Sore throat,98,37.2,111/60,Healthy
+28,Male,Headache,89,36.0,174/92,Cold
+74,Female,Cough,103,37.5,171/82,Healthy
+23,Female,Runny nose,73,38.2,119/97,Flu
+53,Female,Shortness of breath,94,36.6,143/67,Healthy
+41,Female,Sore throat,109,35.7,154/60,Cold
+19,Male,Body ache,101,36.7,173/91,Healthy
+39,Male,Body ache,64,37.6,125/117,Healthy
+27,Female,Fatigue,84,37.1,151/116,Healthy
+43,Female,Sore throat,106,39.9,91/60,Healthy
+61,Female,Sore throat,67,39.5,109/76,Healthy
+49,Male,Fatigue,65,39.7,125/98,Healthy
+73,Male,Body ache,114,36.7,169/73,Healthy
+40,Male,Fever,118,39.3,157/92,Pneumonia
+64,Male,Shortness of breath,80,36.0,120/69,Cold
+18,Female,Runny nose,83,36.9,156/73,Healthy
+19,Female,Body ache,76,38.4,112/60,Healthy
+46,Female,Shortness of breath,71,36.6,157/117,Healthy
+71,Male,Fatigue,105,39.7,155/118,Flu
+19,Male,Body ache,73,37.6,142/71,Healthy
+38,Male,Shortness of breath,60,39.6,111/81,Healthy
+46,Male,Fever,80,39.5,179/73,Flu
+21,Female,Fever,116,39.6,131/96,Pneumonia
+66,Male,Runny nose,70,36.5,115/88,Healthy
+23,Male,Body ache,99,35.5,109/113,Healthy
+71,Female,Sore throat,81,37.3,146/77,Healthy
+71,Male,Runny nose,116,38.9,138/68,Healthy
+47,Female,Fever,78,39.4,176/72,Flu
+50,Female,Body ache,115,38.9,176/118,Healthy
+41,Male,Cough,74,38.0,148/61,Bronchitis
+28,Male,Body ache,74,37.2,147/95,Healthy
+60,Male,Fever,64,37.6,138/114,Healthy
+67,Female,Shortness of breath,110,37.1,102/99,Healthy
+28,Female,Shortness of breath,111,36.5,170/72,Bronchitis
+55,Female,Runny nose,115,38.6,150/75,Healthy
+60,Female,Headache,84,38.2,118/65,Flu
+30,Male,Fatigue,67,37.7,176/76,Healthy
+35,Male,Fever,99,37.2,123/76,Healthy
+53,Male,Fever,64,35.7,142/89,Cold
+34,Male,Headache,104,36.5,145/95,Healthy
+72,Female,Fever,65,36.9,102/78,Healthy
+78,Female,Shortness of breath,85,38.3,105/66,Flu
+64,Female,Headache,76,39.0,157/69,Healthy
+58,Male,Fatigue,89,39.0,158/76,Healthy
+28,Male,Fever,69,39.2,139/90,Flu
+44,Female,Fatigue,108,38.1,167/90,Flu
+52,Male,Sore throat,110,38.1,155/92,Healthy
+74,Male,Cough,113,38.4,115/106,Pneumonia
+40,Female,Cough,114,37.6,140/112,Healthy
+30,Female,Sore throat,64,39.8,147/77,Healthy
+26,Male,Cough,61,39.4,132/108,Flu
+66,Female,Runny nose,74,40.0,145/97,Healthy
+52,Female,Fatigue,90,37.6,147/100,Healthy
+53,Female,Fatigue,84,38.4,178/61,Flu
+57,Male,Shortness of breath,111,37.8,161/71,Healthy
+39,Male,Runny nose,91,39.4,177/113,Flu
+73,Male,Runny nose,99,36.7,145/114,Healthy
+43,Male,Shortness of breath,107,38.1,161/73,Flu
+44,Female,Fever,97,39.5,131/96,Flu
+51,Female,Headache,85,39.2,137/81,Flu
+78,Male,Fatigue,101,36.0,122/80,Cold
+79,Male,Headache,64,38.7,173/107,Healthy
+38,Female,Shortness of breath,119,37.5,162/78,Healthy
+34,Male,Runny nose,114,36.9,160/84,Healthy
+52,Male,Body ache,117,36.2,150/79,Bronchitis
+47,Male,Fatigue,80,37.4,178/63,Healthy
+43,Female,Headache,108,37.8,138/64,Healthy
+49,Male,Sore throat,103,39.9,166/107,Pneumonia
+64,Female,Fatigue,118,39.0,99/61,Healthy
+63,Female,Cough,118,39.7,116/64,Flu
+25,Female,Headache,68,36.9,136/79,Healthy
+57,Female,Shortness of breath,68,38.9,166/72,Healthy
+19,Male,Shortness of breath,103,39.7,96/85,Pneumonia
+53,Male,Body ache,119,36.4,106/79,Healthy
+74,Female,Runny nose,69,39.7,113/91,Bronchitis
+37,Male,Fever,118,38.1,92/103,Pneumonia
+45,Male,Sore throat,76,38.1,128/101,Healthy
+70,Female,Shortness of breath,78,37.1,148/72,Healthy
+58,Female,Body ache,95,40.0,105/116,Healthy
+41,Male,Runny nose,89,35.9,176/115,Healthy
+42,Male,Body ache,105,38.2,173/84,Healthy
+42,Male,Shortness of breath,111,38.6,104/78,Flu
+73,Male,Fatigue,70,37.1,132/113,Healthy
+70,Female,Body ache,94,37.7,95/85,Healthy
+51,Female,Body ache,102,36.8,91/115,Bronchitis
+45,Female,Runny nose,84,36.3,112/113,Healthy
+73,Male,Shortness of breath,108,35.7,134/92,Healthy
+52,Female,Fever,75,39.0,128/117,Flu
+42,Male,Runny nose,99,39.1,99/110,Flu
+22,Female,Fever,108,36.9,131/97,Healthy
+54,Female,Cough,81,39.5,116/111,Flu
+75,Female,Shortness of breath,95,36.4,116/112,Healthy
+57,Male,Fatigue,62,35.9,117/103,Healthy
+18,Female,Headache,95,35.9,166/105,Healthy
+64,Female,Shortness of breath,62,36.5,136/65,Bronchitis
+49,Male,Runny nose,77,39.1,92/100,Healthy
+48,Male,Sore throat,98,39.5,90/102,Healthy
+76,Male,Sore throat,67,37.0,154/92,Healthy
+44,Female,Body ache,67,37.9,92/72,Healthy
+42,Male,Body ache,105,36.9,93/67,Healthy
+70,Male,Cough,116,39.0,140/111,Healthy
+71,Female,Headache,87,38.7,116/100,Healthy
+46,Female,Body ache,72,36.2,92/70,Healthy
+75,Male,Body ache,68,36.9,132/94,Bronchitis
+75,Female,Body ache,77,39.3,134/86,Bronchitis
+63,Male,Runny nose,64,39.7,160/64,Healthy
+57,Male,Runny nose,74,36.7,151/91,Healthy
+36,Female,Fatigue,60,37.9,157/69,Healthy
+25,Male,Cough,60,36.6,172/65,Bronchitis
+52,Male,Shortness of breath,61,35.9,113/93,Cold
+78,Female,Body ache,104,36.5,150/69,Healthy
+62,Male,Runny nose,97,39.4,179/76,Healthy
+57,Male,Runny nose,78,36.0,158/78,Healthy
+28,Female,Sore throat,98,39.2,167/81,Healthy
+61,Female,Shortness of breath,99,39.0,158/66,Healthy
+25,Female,Headache,62,39.8,128/108,Healthy
+29,Female,Runny nose,100,36.2,119/115,Cold
+60,Male,Headache,83,38.2,145/118,Healthy
+74,Male,Fatigue,102,37.8,140/60,Bronchitis
+77,Female,Fatigue,112,39.0,112/107,Flu
+22,Female,Fever,88,39.9,102/97,Flu
+31,Female,Runny nose,93,36.4,139/92,Cold
+23,Female,Sore throat,96,38.2,116/113,Healthy
+75,Male,Fatigue,68,36.1,166/113,Cold
+79,Male,Fatigue,73,36.7,91/103,Healthy
+56,Female,Cough,67,39.1,128/73,Bronchitis
+45,Female,Fatigue,111,35.8,127/78,Healthy
